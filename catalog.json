@@ -1,0 +1,1076 @@
+{
+ "brand": "CLAVIS",
+ "updated": "2026-12-15",
+ "currency": "RUB",
+ "contacts": {
+  "phone": "+7 977 644-88-45",
+  "phoneHref": "+79776448845",
+  "email": "order.clavis@yandex.ru"
+ },
+ "products": [
+  {
+   "id": "granat-smorodina",
+   "name": "Гранат / Чёрная смородина",
+   "brand": "CLAVIS",
+   "type": "Концентрат",
+   "line": "Новинки",
+   "taste": "Терпкий, ягодный, глубокий",
+   "family": "Ягоды",
+   "volume": "0,75 л",
+   "brix": "45",
+   "ph": "2,4",
+   "alcohol": "0% ABV",
+   "uses": [
+    "Лимонады",
+    "Бар",
+    "Чай"
+   ],
+   "price_rub": 800,
+   "url": "https://lubeznygospodin.github.io/clavis-prototype/vkus-granat-smorodina.html",
+   "image": "https://lubeznygospodin.github.io/clavis-prototype/img/p/granat-smorodina.webp"
+  },
+  {
+   "id": "oblepiha-med-limon",
+   "name": "Облепиха / Мёд / Лимон",
+   "brand": "CLAVIS",
+   "type": "Кордиал",
+   "line": "Новинки",
+   "taste": "Солнечный, медовый, кислый",
+   "family": "Фрукты и цитрус",
+   "volume": "0,75 л",
+   "brix": "37",
+   "ph": "3,0",
+   "alcohol": "0% ABV",
+   "uses": [
+    "Лимонады",
+    "Бар",
+    "Чай"
+   ],
+   "price_rub": 800,
+   "url": "https://lubeznygospodin.github.io/clavis-prototype/vkus-oblepiha-med-limon.html",
+   "image": "https://lubeznygospodin.github.io/clavis-prototype/img/p/oblepiha-med-limon.webp"
+  },
+  {
+   "id": "kalina-malina",
+   "name": "Калина / Малина",
+   "brand": "CLAVIS",
+   "type": "Кордиал",
+   "line": "Новинки",
+   "taste": "Ягодный, с лёгкой горчинкой",
+   "family": "Ягоды",
+   "volume": "0,75 л",
+   "brix": "37",
+   "ph": "3,0",
+   "alcohol": "0% ABV",
+   "uses": [
+    "Лимонады",
+    "Бар",
+    "Чай"
+   ],
+   "price_rub": 800,
+   "url": "https://lubeznygospodin.github.io/clavis-prototype/vkus-kalina-malina.html",
+   "image": "https://lubeznygospodin.github.io/clavis-prototype/img/p/kalina-malina.webp"
+  },
+  {
+   "id": "brusnika-pihta",
+   "name": "Брусника / Пихта",
+   "brand": "CLAVIS",
+   "type": "Концентрат",
+   "line": "Новинки",
+   "taste": "Хвойный, кислый, северный",
+   "family": "Ягоды",
+   "volume": "0,75 л",
+   "brix": "47",
+   "ph": "2,1",
+   "alcohol": "0% ABV",
+   "uses": [
+    "Лимонады",
+    "Бар",
+    "Чай"
+   ],
+   "price_rub": 800,
+   "url": "https://lubeznygospodin.github.io/clavis-prototype/vkus-brusnika-pihta.html",
+   "image": "https://lubeznygospodin.github.io/clavis-prototype/img/p/brusnika-pihta.webp"
+  },
+  {
+   "id": "moroshka-malina-pihta",
+   "name": "Морошка / Малина / Пихта",
+   "brand": "CLAVIS",
+   "type": "Кордиал",
+   "line": "Новинки",
+   "taste": "Хвойный, ягодный, сладкий",
+   "family": "Ягоды",
+   "volume": "0,75 л",
+   "brix": "31,5",
+   "ph": "2,5",
+   "alcohol": "0% ABV",
+   "uses": [
+    "Лимонады",
+    "Бар"
+   ],
+   "price_rub": 925,
+   "url": "https://lubeznygospodin.github.io/clavis-prototype/vkus-moroshka-malina-pihta.html",
+   "image": "https://lubeznygospodin.github.io/clavis-prototype/img/p/moroshka-malina-pihta.webp"
+  },
+  {
+   "id": "klyukva-citrus-rozmarin",
+   "name": "Клюква / Цитрус / Розмарин",
+   "brand": "CLAVIS",
+   "type": "Кордиал",
+   "line": "Новинки",
+   "taste": "Согревающий, пряный, ягодный",
+   "family": "Ягоды",
+   "volume": "0,75 л",
+   "brix": "33,4",
+   "ph": "2,4",
+   "alcohol": "0% ABV",
+   "uses": [
+    "Бар",
+    "Чай"
+   ],
+   "price_rub": 800,
+   "url": "https://lubeznygospodin.github.io/clavis-prototype/vkus-klyukva-citrus-rozmarin.html",
+   "image": "https://lubeznygospodin.github.io/clavis-prototype/img/p/klyukva-citrus-rozmarin.webp"
+  },
+  {
+   "id": "malina-marakuya-lemongrass",
+   "name": "Малина / Маракуйя / Лемонграсс",
+   "brand": "CLAVIS",
+   "type": "Концентрат",
+   "line": "Новинки",
+   "taste": "Тропический, ягодный, травяной",
+   "family": "Фрукты и цитрус",
+   "volume": "0,75 л",
+   "brix": "51",
+   "ph": "3,0",
+   "alcohol": "0% ABV",
+   "uses": [
+    "Лимонады",
+    "Бар",
+    "Чай"
+   ],
+   "price_rub": 800,
+   "url": "https://lubeznygospodin.github.io/clavis-prototype/vkus-malina-marakuya-lemongrass.html",
+   "image": "https://lubeznygospodin.github.io/clavis-prototype/img/p/malina-marakuya-lemongrass.webp"
+  },
+  {
+   "id": "taivanskaya-dynya",
+   "name": "Тайваньская дыня",
+   "brand": "CLAVIS",
+   "type": "Концентрат",
+   "line": "Новинки",
+   "taste": "Сочный, сладкий, свежий",
+   "family": "Фрукты и цитрус",
+   "volume": "0,75 л",
+   "brix": "45",
+   "ph": "2,5",
+   "alcohol": "0% ABV",
+   "uses": [
+    "Лимонады",
+    "Бар"
+   ],
+   "price_rub": 800,
+   "url": "https://lubeznygospodin.github.io/clavis-prototype/vkus-taivanskaya-dynya.html",
+   "image": "https://lubeznygospodin.github.io/clavis-prototype/img/p/taivanskaya-dynya.webp"
+  },
+  {
+   "id": "sok-limona",
+   "name": "Сок лимона · прямой отжим",
+   "brand": "CLAVIS",
+   "type": "Сок прямого отжима",
+   "line": "Новинки",
+   "taste": "Чистая кислота без отжима за стойкой",
+   "family": "Фрукты и цитрус",
+   "volume": "1 л",
+   "brix": "7",
+   "ph": "2,3",
+   "alcohol": "0% ABV",
+   "uses": [
+    "Лимонады",
+    "Бар",
+    "Чай"
+   ],
+   "price_rub": null,
+   "url": "https://lubeznygospodin.github.io/clavis-prototype/vkus-sok-limona.html",
+   "image": "https://lubeznygospodin.github.io/clavis-prototype/img/p/sok-limona.webp"
+  },
+  {
+   "id": "sok-layma",
+   "name": "Сок лайма · прямой отжим",
+   "brand": "CLAVIS",
+   "type": "Сок прямого отжима",
+   "line": "Новинки",
+   "taste": "Лайм для гимлета и мохито",
+   "family": "Фрукты и цитрус",
+   "volume": "1 л",
+   "brix": "6",
+   "ph": "2,3",
+   "alcohol": "0% ABV",
+   "uses": [
+    "Лимонады",
+    "Бар",
+    "Чай"
+   ],
+   "price_rub": null,
+   "url": "https://lubeznygospodin.github.io/clavis-prototype/vkus-sok-layma.html",
+   "image": "https://lubeznygospodin.github.io/clavis-prototype/img/p/sok-layma.webp"
+  },
+  {
+   "id": "osnova-dlya-tonika",
+   "name": "Основа для тоника · 1:8",
+   "brand": "CLAVIS",
+   "type": "Основа для тоника",
+   "line": "Новинки",
+   "taste": "Домашний тоник из бутылки и содовой",
+   "family": "Травы и специи",
+   "volume": "1 л",
+   "brix": "40,6",
+   "ph": "2,1",
+   "alcohol": "0% ABV",
+   "uses": [
+    "Лимонады",
+    "Бар"
+   ],
+   "price_rub": null,
+   "url": "https://lubeznygospodin.github.io/clavis-prototype/vkus-osnova-dlya-tonika.html",
+   "image": "https://lubeznygospodin.github.io/clavis-prototype/img/p/osnova-dlya-tonika.webp"
+  },
+  {
+   "id": "bombyao-limon-laym",
+   "name": "Бомбяо · Лимон и лайм",
+   "brand": "CLAVIS",
+   "type": "Кордиал",
+   "line": "Новинки",
+   "taste": "Кисло-сладкий: 65% кислоты и 35% сладости",
+   "family": "Фрукты и цитрус",
+   "volume": "0,75 л",
+   "brix": null,
+   "ph": null,
+   "alcohol": "0% ABV",
+   "uses": [
+    "Лимонады",
+    "Бар"
+   ],
+   "price_rub": null,
+   "url": "https://lubeznygospodin.github.io/clavis-prototype/vkus-bombyao-limon-laym.html",
+   "image": "https://lubeznygospodin.github.io/clavis-prototype/img/p/bombyao-limon-laym.webp"
+  },
+  {
+   "id": "kryzhovnik-apelsin-myata",
+   "name": "Крыжовник / Апельсин / Мята",
+   "brand": "CLAVIS",
+   "type": "Концентрат",
+   "line": "Новинки",
+   "taste": "Вкус летнего солнца, 40 порций из бутылки",
+   "family": "Фрукты и цитрус",
+   "volume": "1 л",
+   "brix": null,
+   "ph": null,
+   "alcohol": "0% ABV",
+   "uses": [
+    "Лимонады",
+    "Бар",
+    "Чай"
+   ],
+   "price_rub": null,
+   "url": "https://lubeznygospodin.github.io/clavis-prototype/vkus-kryzhovnik-apelsin-myata.html",
+   "image": "https://lubeznygospodin.github.io/clavis-prototype/img/p/kryzhovnik-apelsin-myata.webp"
+  },
+  {
+   "id": "malina-imbir",
+   "name": "Малина / Имбирь",
+   "brand": "CLAVIS",
+   "type": "Концентрат",
+   "line": "Концентраты",
+   "taste": "Ягодный, пряный, острый",
+   "family": "Ягоды",
+   "volume": "0,75 л",
+   "brix": null,
+   "ph": null,
+   "alcohol": "0% ABV",
+   "uses": [
+    "Лимонады",
+    "Бар",
+    "Чай"
+   ],
+   "price_rub": null,
+   "url": "https://lubeznygospodin.github.io/clavis-prototype/vkus-malina-imbir.html",
+   "image": "https://lubeznygospodin.github.io/clavis-prototype/img/p/malina-imbir.webp"
+  },
+  {
+   "id": "feyhoa-klubnika-myata",
+   "name": "Фейхоа / Клубника / Мята",
+   "brand": "CLAVIS",
+   "type": "Концентрат",
+   "line": "Концентраты",
+   "taste": "Зелёный, ягодный, мятный",
+   "family": "Фрукты и цитрус",
+   "volume": "0,75 л",
+   "brix": "53,6",
+   "ph": "3,1",
+   "alcohol": "0% ABV",
+   "uses": [
+    "Лимонады",
+    "Бар",
+    "Чай"
+   ],
+   "price_rub": 800,
+   "url": "https://lubeznygospodin.github.io/clavis-prototype/vkus-feyhoa-klubnika-myata.html",
+   "image": "https://lubeznygospodin.github.io/clavis-prototype/img/p/feyhoa-klubnika-myata.webp"
+  },
+  {
+   "id": "risling-granat-shalfey",
+   "name": "Рислинг / Гранат / Шалфей",
+   "brand": "CLAVIS",
+   "type": "Концентрат",
+   "line": "Концентраты",
+   "taste": "Винный, гранатовый, травяной",
+   "family": "Травы и специи",
+   "volume": "0,75 л",
+   "brix": "59",
+   "ph": "2,8",
+   "alcohol": "0% ABV",
+   "uses": [
+    "Лимонады",
+    "Чай"
+   ],
+   "price_rub": 800,
+   "url": "https://lubeznygospodin.github.io/clavis-prototype/vkus-risling-granat-shalfey.html",
+   "image": "https://lubeznygospodin.github.io/clavis-prototype/img/p/risling-granat-shalfey.webp"
+  },
+  {
+   "id": "smorodina-apelsin-masala",
+   "name": "Смородина / Апельсин / Масала",
+   "brand": "CLAVIS",
+   "type": "Концентрат",
+   "line": "Концентраты",
+   "taste": "Пряный, цитрусовый, тёплый",
+   "family": "Травы и специи",
+   "volume": "0,75 л",
+   "brix": "52",
+   "ph": "2,9",
+   "alcohol": "0% ABV",
+   "uses": [
+    "Лимонады",
+    "Бар",
+    "Чай"
+   ],
+   "price_rub": 800,
+   "url": "https://lubeznygospodin.github.io/clavis-prototype/vkus-smorodina-apelsin-masala.html",
+   "image": "https://lubeznygospodin.github.io/clavis-prototype/img/p/smorodina-apelsin-masala.webp"
+  },
+  {
+   "id": "glintveyn",
+   "name": "Глинтвейн",
+   "brand": "CLAVIS",
+   "type": "Концентрат",
+   "line": "Концентраты",
+   "taste": "Корица, гвоздика, апельсин",
+   "family": "Травы и специи",
+   "volume": "0,75 л",
+   "brix": "40,2",
+   "ph": "2,8",
+   "alcohol": "0% ABV",
+   "uses": [
+    "Бар",
+    "Чай"
+   ],
+   "price_rub": 800,
+   "url": "https://lubeznygospodin.github.io/clavis-prototype/vkus-glintveyn.html",
+   "image": "https://lubeznygospodin.github.io/clavis-prototype/img/p/glintveyn.webp"
+  },
+  {
+   "id": "kivi-kryzhovnik-estragon",
+   "name": "Киви / Крыжовник / Эстрагон",
+   "brand": "CLAVIS",
+   "type": "Концентрат",
+   "line": "Концентраты",
+   "taste": "Кислый, зелёный, тархунный",
+   "family": "Травы и специи",
+   "volume": "0,75 л",
+   "brix": "56",
+   "ph": "2,7",
+   "alcohol": "0% ABV",
+   "uses": [
+    "Лимонады",
+    "Бар"
+   ],
+   "price_rub": 800,
+   "url": "https://lubeznygospodin.github.io/clavis-prototype/vkus-kivi-kryzhovnik-estragon.html",
+   "image": "https://lubeznygospodin.github.io/clavis-prototype/img/p/kivi-kryzhovnik-estragon.webp"
+  },
+  {
+   "id": "wildberry-spritz",
+   "name": "Wildberry Spritz",
+   "brand": "CLAVIS",
+   "type": "Коктейльная основа",
+   "line": "Коктейльная серия",
+   "taste": "Лесные ягоды для спритца",
+   "family": "Ягоды",
+   "volume": "0,75 л",
+   "brix": "39",
+   "ph": "2,6",
+   "alcohol": "0% ABV",
+   "uses": [
+    "Бар"
+   ],
+   "price_rub": 800,
+   "url": "https://lubeznygospodin.github.io/clavis-prototype/vkus-wildberry-spritz.html",
+   "image": "https://lubeznygospodin.github.io/clavis-prototype/img/p/wildberry-spritz.webp"
+  },
+  {
+   "id": "watermelon-negroni",
+   "name": "Watermelon Negroni",
+   "brand": "CLAVIS",
+   "type": "Коктейльная основа",
+   "line": "Коктейльная серия",
+   "taste": "Арбуз и горечь негрони",
+   "family": "Фрукты и цитрус",
+   "volume": "0,75 л",
+   "brix": "33",
+   "ph": "3,1",
+   "alcohol": "0% ABV",
+   "uses": [
+    "Бар"
+   ],
+   "price_rub": 800,
+   "url": "https://lubeznygospodin.github.io/clavis-prototype/vkus-watermelon-negroni.html",
+   "image": "https://lubeznygospodin.github.io/clavis-prototype/img/p/watermelon-negroni.webp"
+  },
+  {
+   "id": "special-bellini",
+   "name": "Special Bellini",
+   "brand": "CLAVIS",
+   "type": "Коктейльная основа",
+   "line": "Коктейльная серия",
+   "taste": "Белый персик для беллини",
+   "family": "Фрукты и цитрус",
+   "volume": "0,75 л",
+   "brix": "33",
+   "ph": "3,6",
+   "alcohol": "0% ABV",
+   "uses": [
+    "Бар"
+   ],
+   "price_rub": 800,
+   "url": "https://lubeznygospodin.github.io/clavis-prototype/vkus-special-bellini.html",
+   "image": "https://lubeznygospodin.github.io/clavis-prototype/img/p/special-bellini.webp"
+  },
+  {
+   "id": "passion-vanilla-tiny",
+   "name": "Passion Vanilla Tiny",
+   "brand": "CLAVIS",
+   "type": "Коктейльная основа",
+   "line": "Коктейльная серия",
+   "taste": "Маракуйя и ваниль",
+   "family": "Десерт и чай",
+   "volume": "0,75 л",
+   "brix": "32",
+   "ph": "2,4",
+   "alcohol": "0% ABV",
+   "uses": [
+    "Бар"
+   ],
+   "price_rub": 800,
+   "url": "https://lubeznygospodin.github.io/clavis-prototype/vkus-passion-vanilla-tiny.html",
+   "image": "https://lubeznygospodin.github.io/clavis-prototype/img/p/passion-vanilla-tiny.webp"
+  },
+  {
+   "id": "chernaya-smorodina-ladan",
+   "name": "Чёрная смородина / Ладан",
+   "brand": "CLAVIS",
+   "type": "Кордиал",
+   "line": "Кордиалы",
+   "taste": "Ягодный, древесный, пряный",
+   "family": "Ягоды",
+   "volume": "0,75 л",
+   "brix": null,
+   "ph": null,
+   "alcohol": "0% ABV",
+   "uses": [
+    "Лимонады",
+    "Бар"
+   ],
+   "price_rub": null,
+   "url": "https://lubeznygospodin.github.io/clavis-prototype/vkus-chernaya-smorodina-ladan.html",
+   "image": "https://lubeznygospodin.github.io/clavis-prototype/img/p/chernaya-smorodina-ladan.webp"
+  },
+  {
+   "id": "sagan-dayla-vanil-yabloko",
+   "name": "Саган дайля / Ваниль / Зелёное яблоко",
+   "brand": "CLAVIS",
+   "type": "Кордиал",
+   "line": "Кордиалы",
+   "taste": "Травянистый, свежий",
+   "family": "Травы и специи",
+   "volume": "0,75 л",
+   "brix": null,
+   "ph": null,
+   "alcohol": "0% ABV",
+   "uses": [
+    "Лимонады",
+    "Бар"
+   ],
+   "price_rub": null,
+   "url": "https://lubeznygospodin.github.io/clavis-prototype/vkus-sagan-dayla-vanil-yabloko.html",
+   "image": "https://lubeznygospodin.github.io/clavis-prototype/img/p/sagan-dayla-vanil-yabloko.webp"
+  },
+  {
+   "id": "shiso-zemlyanika-lemongrass",
+   "name": "Шисо / Земляника / Лемонграсс",
+   "brand": "CLAVIS",
+   "type": "Кордиал",
+   "line": "Кордиалы",
+   "taste": "Травяной, ягодный, свежий",
+   "family": "Травы и специи",
+   "volume": "0,75 л",
+   "brix": "33,2",
+   "ph": "2,2",
+   "alcohol": "0% ABV",
+   "uses": [
+    "Бар"
+   ],
+   "price_rub": 800,
+   "url": "https://lubeznygospodin.github.io/clavis-prototype/vkus-shiso-zemlyanika-lemongrass.html",
+   "image": "https://lubeznygospodin.github.io/clavis-prototype/img/p/shiso-zemlyanika-lemongrass.webp"
+  },
+  {
+   "id": "kastella-klubnika-tonka",
+   "name": "Кастелла кейк / Клубника / Бобы тонка",
+   "brand": "CLAVIS",
+   "type": "Кордиал",
+   "line": "Кордиалы",
+   "taste": "Десертный, клубничный, ванильный",
+   "family": "Десерт и чай",
+   "volume": "0,75 л",
+   "brix": "35",
+   "ph": "2,1",
+   "alcohol": "0% ABV",
+   "uses": [
+    "Бар"
+   ],
+   "price_rub": 800,
+   "url": "https://lubeznygospodin.github.io/clavis-prototype/vkus-kastella-klubnika-tonka.html",
+   "image": "https://lubeznygospodin.github.io/clavis-prototype/img/p/kastella-klubnika-tonka.webp"
+  },
+  {
+   "id": "arbuz-bitter",
+   "name": "Арбуз / Безалкогольный биттер",
+   "brand": "CLAVIS",
+   "type": "Кордиал",
+   "line": "Кордиалы",
+   "taste": "Сочный, горьковатый",
+   "family": "Фрукты и цитрус",
+   "volume": "0,75 л",
+   "brix": "33",
+   "ph": "2,6",
+   "alcohol": "0% ABV",
+   "uses": [
+    "Бар"
+   ],
+   "price_rub": 800,
+   "url": "https://lubeznygospodin.github.io/clavis-prototype/vkus-arbuz-bitter.html",
+   "image": "https://lubeznygospodin.github.io/clavis-prototype/img/p/arbuz-bitter.webp"
+  },
+  {
+   "id": "roza-reven-greypfrut",
+   "name": "Роза / Ревень / Грейпфрут",
+   "brand": "CLAVIS",
+   "type": "Кордиал",
+   "line": "Кордиалы",
+   "taste": "Цветочный, кислый, горьковатый",
+   "family": "Цветы",
+   "volume": "0,75 л",
+   "brix": "35,8",
+   "ph": "2,3",
+   "alcohol": "0% ABV",
+   "uses": [
+    "Бар"
+   ],
+   "price_rub": 800,
+   "url": "https://lubeznygospodin.github.io/clavis-prototype/vkus-roza-reven-greypfrut.html",
+   "image": "https://lubeznygospodin.github.io/clavis-prototype/img/p/roza-reven-greypfrut.webp"
+  },
+  {
+   "id": "persik-hanibush-laym-estragon",
+   "name": "Персик / Ханибуш / Кафирский лайм / Эстрагон",
+   "brand": "CLAVIS",
+   "type": "Кордиал",
+   "line": "Кордиалы",
+   "taste": "Персиковый, чайный, цитрусовый",
+   "family": "Фрукты и цитрус",
+   "volume": "0,75 л",
+   "brix": "36",
+   "ph": "2,1",
+   "alcohol": "0% ABV",
+   "uses": [
+    "Бар"
+   ],
+   "price_rub": 800,
+   "url": "https://lubeznygospodin.github.io/clavis-prototype/vkus-persik-hanibush-laym-estragon.html",
+   "image": "https://lubeznygospodin.github.io/clavis-prototype/img/p/persik-hanibush-laym-estragon.webp"
+  },
+  {
+   "id": "bazilik",
+   "name": "Базилик",
+   "brand": "CLAVIS",
+   "type": "Кордиал",
+   "line": "Кордиалы",
+   "taste": "Душистый, пряный",
+   "family": "Травы и специи",
+   "volume": "0,75 л",
+   "brix": "33,4",
+   "ph": "2,7",
+   "alcohol": "0% ABV",
+   "uses": [
+    "Бар"
+   ],
+   "price_rub": 800,
+   "url": "https://lubeznygospodin.github.io/clavis-prototype/vkus-bazilik.html",
+   "image": "https://lubeznygospodin.github.io/clavis-prototype/img/p/bazilik.webp"
+  },
+  {
+   "id": "dragonfrut-lichi-kardamon",
+   "name": "Драгонфрут / Личи / Белый кардамон",
+   "brand": "CLAVIS",
+   "type": "Кордиал",
+   "line": "Кордиалы",
+   "taste": "Экзотический, пряный",
+   "family": "Фрукты и цитрус",
+   "volume": "0,75 л",
+   "brix": "33,9",
+   "ph": "2,3",
+   "alcohol": "0% ABV",
+   "uses": [
+    "Лимонады",
+    "Бар"
+   ],
+   "price_rub": 800,
+   "url": "https://lubeznygospodin.github.io/clavis-prototype/vkus-dragonfrut-lichi-kardamon.html",
+   "image": "https://lubeznygospodin.github.io/clavis-prototype/img/p/dragonfrut-lichi-kardamon.webp"
+  },
+  {
+   "id": "grusha-zhasmin-vinograd",
+   "name": "Груша / Жасмин / Виноград",
+   "brand": "CLAVIS",
+   "type": "Кордиал",
+   "line": "Кордиалы",
+   "taste": "Цветочный, сочный",
+   "family": "Цветы",
+   "volume": "0,75 л",
+   "brix": "32",
+   "ph": "2,2",
+   "alcohol": "0% ABV",
+   "uses": [
+    "Лимонады",
+    "Бар"
+   ],
+   "price_rub": 800,
+   "url": "https://lubeznygospodin.github.io/clavis-prototype/vkus-grusha-zhasmin-vinograd.html",
+   "image": "https://lubeznygospodin.github.io/clavis-prototype/img/p/grusha-zhasmin-vinograd.webp"
+  },
+  {
+   "id": "pandan-banan-vermut",
+   "name": "Пандан / Банан / Безалкогольный вермут",
+   "brand": "CLAVIS",
+   "type": "Кордиал",
+   "line": "Кордиалы",
+   "taste": "Сливочный, травяной, винный",
+   "family": "Десерт и чай",
+   "volume": "0,75 л",
+   "brix": "33,3",
+   "ph": "2,0",
+   "alcohol": "0% ABV",
+   "uses": [
+    "Бар"
+   ],
+   "price_rub": 800,
+   "url": "https://lubeznygospodin.github.io/clavis-prototype/vkus-pandan-banan-vermut.html",
+   "image": "https://lubeznygospodin.github.io/clavis-prototype/img/p/pandan-banan-vermut.webp"
+  },
+  {
+   "id": "limonnyy-tart-sencha-vanil",
+   "name": "Лимонный тарт / Сенча / Ваниль",
+   "brand": "CLAVIS",
+   "type": "Кордиал",
+   "line": "Кордиалы",
+   "taste": "Десертный, чайный, лимонный",
+   "family": "Десерт и чай",
+   "volume": "0,75 л",
+   "brix": "33",
+   "ph": "2,2",
+   "alcohol": "0% ABV",
+   "uses": [
+    "Бар"
+   ],
+   "price_rub": 800,
+   "url": "https://lubeznygospodin.github.io/clavis-prototype/vkus-limonnyy-tart-sencha-vanil.html",
+   "image": "https://lubeznygospodin.github.io/clavis-prototype/img/p/limonnyy-tart-sencha-vanil.webp"
+  },
+  {
+   "id": "yudzu-bambuk-lemongrass",
+   "name": "Юдзу / Бамбук / Лемонграсс",
+   "brand": "CLAVIS",
+   "type": "Кордиал",
+   "line": "Кордиалы",
+   "taste": "Цитрусовый, свежий, травяной",
+   "family": "Фрукты и цитрус",
+   "volume": "0,75 л",
+   "brix": "32,5",
+   "ph": "2,2",
+   "alcohol": "0% ABV",
+   "uses": [
+    "Бар"
+   ],
+   "price_rub": 800,
+   "url": "https://lubeznygospodin.github.io/clavis-prototype/vkus-yudzu-bambuk-lemongrass.html",
+   "image": "https://lubeznygospodin.github.io/clavis-prototype/img/p/yudzu-bambuk-lemongrass.webp"
+  },
+  {
+   "id": "lavanda-zizifora-kaktus",
+   "name": "Лаванда / Зизифора / Кактус",
+   "brand": "CLAVIS",
+   "type": "Кордиал",
+   "line": "Кордиалы",
+   "taste": "Цветочный, мятный, свежий",
+   "family": "Цветы",
+   "volume": "0,75 л",
+   "brix": "34",
+   "ph": "2,1",
+   "alcohol": "0% ABV",
+   "uses": [
+    "Бар"
+   ],
+   "price_rub": 800,
+   "url": "https://lubeznygospodin.github.io/clavis-prototype/vkus-lavanda-zizifora-kaktus.html",
+   "image": "https://lubeznygospodin.github.io/clavis-prototype/img/p/lavanda-zizifora-kaktus.webp"
+  },
+  {
+   "id": "mango-marakuya-kokos",
+   "name": "Манго / Маракуйя / Кокос",
+   "brand": "CLAVIS",
+   "type": "Кордиал",
+   "line": "Кордиалы",
+   "taste": "Тропический, сливочный",
+   "family": "Фрукты и цитрус",
+   "volume": "0,75 л",
+   "brix": "40",
+   "ph": "2,8",
+   "alcohol": "0% ABV",
+   "uses": [
+    "Лимонады",
+    "Бар",
+    "Чай"
+   ],
+   "price_rub": 800,
+   "url": "https://lubeznygospodin.github.io/clavis-prototype/vkus-mango-marakuya-kokos.html",
+   "image": "https://lubeznygospodin.github.io/clavis-prototype/img/p/mango-marakuya-kokos.webp"
+  },
+  {
+   "id": "vasilki-cheremuha-golubika",
+   "name": "Васильки / Черёмуха / Голубика",
+   "brand": "CLAVIS",
+   "type": "Кордиал",
+   "line": "Кордиалы",
+   "taste": "Цветочный, миндальный, ягодный",
+   "family": "Цветы",
+   "volume": "0,75 л",
+   "brix": "38",
+   "ph": "2,3",
+   "alcohol": "0% ABV",
+   "uses": [
+    "Бар"
+   ],
+   "price_rub": 800,
+   "url": "https://lubeznygospodin.github.io/clavis-prototype/vkus-vasilki-cheremuha-golubika.html",
+   "image": "https://lubeznygospodin.github.io/clavis-prototype/img/p/vasilki-cheremuha-golubika.webp"
+  },
+  {
+   "id": "oblepiha-donnik",
+   "name": "Облепиха / Донник",
+   "brand": "CLAVIS",
+   "type": "Кордиал",
+   "line": "Кордиалы",
+   "taste": "Облепиховый, медовый, луговой",
+   "family": "Фрукты и цитрус",
+   "volume": "0,75 л",
+   "brix": "37,8",
+   "ph": "2,6",
+   "alcohol": "0% ABV",
+   "uses": [
+    "Лимонады",
+    "Бар",
+    "Чай"
+   ],
+   "price_rub": 800,
+   "url": "https://lubeznygospodin.github.io/clavis-prototype/vkus-oblepiha-donnik.html",
+   "image": "https://lubeznygospodin.github.io/clavis-prototype/img/p/oblepiha-donnik.webp"
+  },
+  {
+   "id": "belgiyskaya-vishnya",
+   "name": "Бельгийская вишня",
+   "brand": "CLAVIS",
+   "type": "Кордиал",
+   "line": "Кордиалы",
+   "taste": "Вишнёвый, плотный",
+   "family": "Ягоды",
+   "volume": "0,75 л",
+   "brix": "50",
+   "ph": "2,5",
+   "alcohol": "0% ABV",
+   "uses": [
+    "Лимонады",
+    "Бар",
+    "Чай"
+   ],
+   "price_rub": 800,
+   "url": "https://lubeznygospodin.github.io/clavis-prototype/vkus-belgiyskaya-vishnya.html",
+   "image": "https://lubeznygospodin.github.io/clavis-prototype/img/p/belgiyskaya-vishnya.webp"
+  },
+  {
+   "id": "mohito",
+   "name": "Мохито",
+   "brand": "CLAVIS",
+   "type": "Кордиал",
+   "line": "Кордиалы",
+   "taste": "Мята и лайм",
+   "family": "Травы и специи",
+   "volume": "0,75 л",
+   "brix": "49",
+   "ph": "2,5",
+   "alcohol": "0% ABV",
+   "uses": [
+    "Лимонады",
+    "Бар"
+   ],
+   "price_rub": 800,
+   "url": "https://lubeznygospodin.github.io/clavis-prototype/vkus-mohito.html",
+   "image": "https://lubeznygospodin.github.io/clavis-prototype/img/p/mohito.webp"
+  },
+  {
+   "id": "kalamansi-limonnyy-mirt",
+   "name": "Каламанси / Лимонный мирт",
+   "brand": "CLAVIS",
+   "type": "Кордиал",
+   "line": "Кордиалы",
+   "taste": "Яркий цитрус",
+   "family": "Фрукты и цитрус",
+   "volume": "0,75 л",
+   "brix": "44,6",
+   "ph": "2,5",
+   "alcohol": "0% ABV",
+   "uses": [
+    "Лимонады",
+    "Бар",
+    "Чай"
+   ],
+   "price_rub": 800,
+   "url": "https://lubeznygospodin.github.io/clavis-prototype/vkus-kalamansi-limonnyy-mirt.html",
+   "image": "https://lubeznygospodin.github.io/clavis-prototype/img/p/kalamansi-limonnyy-mirt.webp"
+  },
+  {
+   "id": "zhimolost-zemlyanika-smorodina",
+   "name": "Жимолость / Земляника / Смородина",
+   "brand": "CLAVIS",
+   "type": "Кордиал",
+   "line": "Кордиалы",
+   "taste": "Лесные ягоды",
+   "family": "Ягоды",
+   "volume": "0,75 л",
+   "brix": "45",
+   "ph": "2,7",
+   "alcohol": "0% ABV",
+   "uses": [
+    "Лимонады",
+    "Бар",
+    "Чай"
+   ],
+   "price_rub": 800,
+   "url": "https://lubeznygospodin.github.io/clavis-prototype/vkus-zhimolost-zemlyanika-smorodina.html",
+   "image": "https://lubeznygospodin.github.io/clavis-prototype/img/p/zhimolost-zemlyanika-smorodina.webp"
+  },
+  {
+   "id": "yudzu-buzina",
+   "name": "Юдзу / Бузина",
+   "brand": "CLAVIS",
+   "type": "Кордиал",
+   "line": "Кордиалы",
+   "taste": "Цитрусовый, цветочный",
+   "family": "Цветы",
+   "volume": "0,75 л",
+   "brix": "45",
+   "ph": "2,6",
+   "alcohol": "0% ABV",
+   "uses": [
+    "Лимонады",
+    "Бар",
+    "Чай"
+   ],
+   "price_rub": 800,
+   "url": "https://lubeznygospodin.github.io/clavis-prototype/vkus-yudzu-buzina.html",
+   "image": "https://lubeznygospodin.github.io/clavis-prototype/img/p/yudzu-buzina.webp"
+  },
+  {
+   "id": "fruitopia-vanil",
+   "name": "FRUITOPIA Ваниль с семенами ванили",
+   "brand": "FRUITOPIA",
+   "type": "Сироп",
+   "line": "FRUITOPIA",
+   "taste": "Ванильный сироп для кофе и десертов",
+   "family": "Десерт и чай",
+   "volume": "1 л",
+   "alcohol": "0% ABV",
+   "uses": [
+    "Кофе",
+    "Бар"
+   ],
+   "price_rub": null,
+   "url": "https://lubeznygospodin.github.io/clavis-prototype/vkus-fruitopia-vanil.html",
+   "image": "https://lubeznygospodin.github.io/clavis-prototype/img/p/fruitopia-vanil.webp"
+  },
+  {
+   "id": "fruitopia-dragonfrut",
+   "name": "FRUITOPIA Драгонфрут, клубника, мята",
+   "brand": "FRUITOPIA",
+   "type": "Концентрат",
+   "line": "FRUITOPIA",
+   "taste": "Ягодный концентрат с мятой",
+   "family": "Фрукты и цитрус",
+   "volume": "1 л",
+   "alcohol": "0% ABV",
+   "uses": [
+    "Лимонады",
+    "Бар"
+   ],
+   "price_rub": null,
+   "url": "https://lubeznygospodin.github.io/clavis-prototype/vkus-fruitopia-dragonfrut.html",
+   "image": "https://lubeznygospodin.github.io/clavis-prototype/img/p/fruitopia-dragonfrut.webp"
+  },
+  {
+   "id": "fruitopia-masala",
+   "name": "FRUITOPIA Масала",
+   "brand": "FRUITOPIA",
+   "type": "Сироп",
+   "line": "FRUITOPIA",
+   "taste": "Пряный сироп для чая и кофе",
+   "family": "Травы и специи",
+   "volume": "1 л",
+   "alcohol": "0% ABV",
+   "uses": [
+    "Кофе",
+    "Чай"
+   ],
+   "price_rub": null,
+   "url": "https://lubeznygospodin.github.io/clavis-prototype/vkus-fruitopia-masala.html",
+   "image": "https://lubeznygospodin.github.io/clavis-prototype/img/p/fruitopia-masala.webp"
+  },
+  {
+   "id": "fruitopia-karamel",
+   "name": "FRUITOPIA Солёная карамель",
+   "brand": "FRUITOPIA",
+   "type": "Сироп",
+   "line": "FRUITOPIA",
+   "taste": "Карамельный сироп с солью",
+   "family": "Десерт и чай",
+   "volume": "1 л",
+   "alcohol": "0% ABV",
+   "uses": [
+    "Кофе",
+    "Бар"
+   ],
+   "price_rub": null,
+   "url": "https://lubeznygospodin.github.io/clavis-prototype/vkus-fruitopia-karamel.html",
+   "image": "https://lubeznygospodin.github.io/clavis-prototype/img/p/fruitopia-karamel.webp"
+  },
+  {
+   "id": "fruitopia-persik",
+   "name": "FRUITOPIA Фиолетовый персик",
+   "brand": "FRUITOPIA",
+   "type": "Сироп",
+   "line": "FRUITOPIA",
+   "taste": "Персиковый сироп",
+   "family": "Фрукты и цитрус",
+   "volume": "1 л",
+   "alcohol": "0% ABV",
+   "uses": [
+    "Кофе",
+    "Лимонады"
+   ],
+   "price_rub": null,
+   "url": "https://lubeznygospodin.github.io/clavis-prototype/vkus-fruitopia-persik.html",
+   "image": "https://lubeznygospodin.github.io/clavis-prototype/img/p/fruitopia-persik.webp"
+  },
+  {
+   "id": "fruitopia-vishnya",
+   "name": "FRUITOPIA Вишня",
+   "brand": "FRUITOPIA",
+   "type": "Концентрат",
+   "line": "FRUITOPIA",
+   "taste": "Вишнёвый концентрат",
+   "family": "Ягоды",
+   "volume": "1 л",
+   "alcohol": "0% ABV",
+   "uses": [
+    "Лимонады",
+    "Бар"
+   ],
+   "price_rub": null,
+   "url": "https://lubeznygospodin.github.io/clavis-prototype/vkus-fruitopia-vishnya.html",
+   "image": "https://lubeznygospodin.github.io/clavis-prototype/img/p/fruitopia-vishnya.webp"
+  },
+  {
+   "id": "fruitopia-malina",
+   "name": "FRUITOPIA Малина",
+   "brand": "FRUITOPIA",
+   "type": "Концентрат",
+   "line": "FRUITOPIA",
+   "taste": "Малиновый концентрат",
+   "family": "Ягоды",
+   "volume": "1 л",
+   "alcohol": "0% ABV",
+   "uses": [
+    "Лимонады",
+    "Бар"
+   ],
+   "price_rub": null,
+   "url": "https://lubeznygospodin.github.io/clavis-prototype/vkus-fruitopia-malina.html",
+   "image": "https://lubeznygospodin.github.io/clavis-prototype/img/p/fruitopia-malina.webp"
+  },
+  {
+   "id": "fruitopia-shokolad",
+   "name": "FRUITOPIA Швейцарский шоколад",
+   "brand": "FRUITOPIA",
+   "type": "Сироп",
+   "line": "FRUITOPIA",
+   "taste": "Шоколадный сироп для кофе",
+   "family": "Десерт и чай",
+   "volume": "1 л",
+   "alcohol": "0% ABV",
+   "uses": [
+    "Кофе"
+   ],
+   "price_rub": null,
+   "url": "https://lubeznygospodin.github.io/clavis-prototype/vkus-fruitopia-shokolad.html",
+   "image": "https://lubeznygospodin.github.io/clavis-prototype/img/p/fruitopia-shokolad.webp"
+  },
+  {
+   "id": "fruitopia-yudzu",
+   "name": "FRUITOPIA Юдзу",
+   "brand": "FRUITOPIA",
+   "type": "Концентрат",
+   "line": "FRUITOPIA",
+   "taste": "Цитрусовый концентрат юдзу",
+   "family": "Фрукты и цитрус",
+   "volume": "1 л",
+   "alcohol": "0% ABV",
+   "uses": [
+    "Лимонады",
+    "Бар",
+    "Чай"
+   ],
+   "price_rub": null,
+   "url": "https://lubeznygospodin.github.io/clavis-prototype/vkus-fruitopia-yudzu.html",
+   "image": "https://lubeznygospodin.github.io/clavis-prototype/img/p/fruitopia-yudzu.webp"
+  }
+ ]
+}

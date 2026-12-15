@@ -8,6 +8,12 @@ const param = (k) => new URLSearchParams(location.search).get(k);
 const byId = (list, id) => list.find((x) => x.id === id);
 const family = (id) => byId(FAMILIES, id);
 const lineName = (id) => byId(LINES, id).name;
+const LINE_PAGE = { new: 'novinki.html', cordial: 'kordialy.html', concentrate: 'koncentraty.html', cocktail: 'kokteylnaya-seriya.html', fruitopia: 'fruitopia.html' };
+const pUrl = (id) => `vkus-${id}.html`;
+const rUrl = (id) => `recept-${id}.html`;
+const aUrl = (id) => `statya-${id}.html`;
+const lineUrl = (id) => LINE_PAGE[id] || `katalog.html?line=${id}`;
+const smImg = (p) => p.img && p.img.replace('img/p/', 'img/p/sm/');
 
 const store = {
   get(k, d) { try { return JSON.parse(localStorage.getItem(k)) ?? d; } catch { return d; } },
@@ -80,12 +86,12 @@ function bottleSVG(p) {
   </svg>`;
 }
 
-function bottleEl(p) { return p.img ? `<img class="bottle" src="${p.img}" alt="${esc(p.name)}" loading="lazy">` : bottleSVG(p); }
-function archFor(p, extra = '') { return `<div class="arch-frame">${botanic(p.family, p.id)}<div class="arch" style="--tint:${mix(p.color)}">${bottleEl(p)}</div>${extra}</div>`; }
+function bottleEl(p, big) { return p.img ? `<img class="bottle" src="${big ? p.img : smImg(p)}" alt="${esc(p.name)}, бутылка CLAVIS"${big ? ' fetchpriority="high"' : ' loading="lazy" decoding="async"'}>` : bottleSVG(p); }
+function archFor(p, extra = '', big) { return `<div class="arch-frame">${botanic(p.family, p.id)}<div class="arch" style="--tint:${mix(p.color)};--c:${p.color}">${bottleEl(p, big)}</div>${extra}</div>`; }
 
 function productCard(p) {
   const priceText = p.price ? rub(p.price) : 'по запросу';
-  return `<a class="product" href="tovar.html?id=${p.id}">
+  return `<a class="product" href="${pUrl(p.id)}">
     ${archFor(p, p.line === 'new' ? '<span class="pbadge">Новинка</span>' : '')}
     <div class="product__line">${esc(lineName(p.line))}</div>
     <div class="product__name">${esc(p.name)}</div>
@@ -98,7 +104,7 @@ function lineCards() {
   const counts = { new: 11, cordial: 20, concentrate: 5, cocktail: 4, fruitopia: 9, perfume: 11 };
   const face = { new: byId(PRODUCTS, 'klyukva-citrus-rozmarin'), cordial: byId(PRODUCTS, 'yudzu-bambuk-lemongrass'), concentrate: byId(PRODUCTS, 'feyhoa-klubnika-myata'), cocktail: byId(PRODUCTS, 'wildberry-spritz'),
     fruitopia: byId(PRODUCTS, 'fruitopia-yudzu'), perfume: { id: 'perfume', name: 'Парфюм для напитков', family: 'flower', color: '#3b2a2a', vol: '30 мл' } };
-  return LINES.map((l) => `<a class="line-card" href="katalog.html?line=${l.id}">${archFor(face[l.id])}<b>${l.name}</b><span>${counts[l.id]} поз. · ${l.note}</span></a>`).join('');
+  return LINES.map((l) => `<a class="line-card" href="${lineUrl(l.id)}">${archFor(face[l.id])}<b>${l.name}</b><span>${counts[l.id]} поз. · ${l.note}</span></a>`).join('');
 }
 
 // Стена логотипов партнёров: каждый логотип отдельным файлом
@@ -107,13 +113,22 @@ function partnersImg() {
 }
 
 function recipeCard(r) {
-  return `<a class="entry" href="recept.html?id=${r.id}"><div class="entry__img"><img src="${r.img}" alt="${esc(r.name)}" loading="lazy"></div>
+  return `<a class="entry" href="${rUrl(r.id)}"><div class="entry__img"><img src="${r.img}" alt="${esc(r.name)}" loading="lazy"></div>
     <div class="entry__body"><div class="eyebrow">${KINDS[r.kind]} · ${r.time}</div><h3>${esc(r.name)}</h3><p>${esc(byId(PRODUCTS, r.product).name)}</p></div></a>`;
 }
 
 function articleCard(a) {
-  return `<a class="entry" href="statya.html?id=${a.id}"><div class="entry__img"><img src="${a.img}" alt="" loading="lazy"></div>
+  return `<a class="entry" href="${aUrl(a.id)}"><div class="entry__img"><img src="${a.img}" alt="" loading="lazy"></div>
     <div class="entry__body"><div class="eyebrow">${esc(a.tag)}</div><h3>${esc(a.title)}</h3><p>${esc(a.lead)}</p><span class="link">Читать</span></div></a>`;
+}
+
+// Галерея на странице вкуса: бутылка целиком и этикетка крупным планом
+function galleries() {
+  $$('[data-gal]').forEach((g) => g.addEventListener('click', (e) => {
+    const b = e.target.closest('[data-i]'); if (!b) return;
+    $$('.gal__img', g).forEach((im, i) => { im.hidden = i !== +b.dataset.i; });
+    $$('.gal__thumbs button', g).forEach((x) => x.classList.toggle('is-on', x === b));
+  }));
 }
 
 /* ---------- Корзина и дегустационный сет ---------- */
@@ -185,7 +200,7 @@ function footer() {
       <div><img class="logo" src="img/logo-white.png" alt="CLAVIS"><p>Основы для коктейлей, лимонадов и чая. Все позиции 0% ABV. Варим с 2020 года.</p>
         <a href="tel:${CONTACTS.phoneHref}">${CONTACTS.phone}</a><a href="mailto:${CONTACTS.email}">${CONTACTS.email}</a></div>
       <div><h4>Для бизнеса</h4><a href="zavedeniyam.html">Заведениям</a><a href="distributoram.html">Дистрибьюторам</a><a href="kontraktnoe-proizvodstvo.html">Контрактное производство</a></div>
-      <div><h4>Вкусы</h4><a href="katalog.html">Каталог</a><a href="recepty.html">Рецепты</a><a href="kordial-koncentrat-sirop.html">Кордиал, концентрат и сироп</a><a href="dlya-doma.html">Для дома</a><a href="zhurnal.html">Журнал</a></div>
+      <div><h4>Вкусы</h4><a href="katalog.html">Каталог</a><a href="kordialy.html">Кордиалы</a><a href="koncentraty.html">Концентраты</a><a href="kokteylnaya-seriya.html">Коктейльная серия</a><a href="fruitopia.html">Сиропы FRUITOPIA</a><a href="novinki.html">Новинки</a><a href="recepty.html">Рецепты</a><a href="kordial-koncentrat-sirop.html">Кордиал, концентрат и сироп</a><a href="dlya-doma.html">Для дома</a><a href="zhurnal.html">Журнал</a></div>
       <div><h4>Компания</h4><a href="o-kompanii.html">О компании</a><a href="kontakty.html">Контакты</a><a href="dostavka.html">Доставка и возврат</a><a href="oferta.html">Оферта</a><a href="politika.html">Политика персональных данных</a><a href="soglasie.html">Согласие на обработку</a></div>
     </div>
     <div class="foot__legal"><span>© CLAVIS, 2020–2026. Продукция не содержит алкоголя.</span><span>Строки о смешивании с крепким алкоголем адресованы профессионалам 18+.</span></div>
@@ -218,8 +233,9 @@ function bindForms() {
 
 /* ---------- Запуск ---------- */
 function mount() {
-  $('[data-header]')?.insertAdjacentHTML('afterbegin', header());
-  $('[data-footer]')?.insertAdjacentHTML('afterbegin', footer());
+  const h = $('[data-header]'), f = $('[data-footer]');
+  if (h && !h.querySelector('.top')) h.insertAdjacentHTML('afterbegin', header());
+  if (f && !f.querySelector('.foot')) f.insertAdjacentHTML('afterbegin', footer());
   document.addEventListener('click', (e) => {
     const drop = e.target.closest('[data-drop]');
     $$('.drop').forEach((d) => { if (!drop || d !== drop.parentElement) { d.classList.remove('is-open'); d.firstElementChild.setAttribute('aria-expanded', 'false'); } });

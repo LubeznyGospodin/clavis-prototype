@@ -455,7 +455,10 @@ p { margin: 0 0 1em; }
 .dark .catbar { background: rgba(7, 6, 10, .94); backdrop-filter: blur(10px); }
 /* Арка: вместо светлой подложки с ветками свечение цвета вкуса, как сцена на главной */
 .dark .botanic { display: none; }
-.dark .arch { background: radial-gradient(ellipse 70% 55% at 50% 88%, color-mix(in srgb, var(--tint, #444) 55%, #000) 0%, #0d0b10 72%); border: 1px solid rgba(255, 255, 255, .06); }
+.dark .arch { background: radial-gradient(ellipse 75% 50% at 50% 92%, color-mix(in srgb, var(--c, #555) 62%, #000) 0%, transparent 70%), radial-gradient(ellipse 90% 70% at 50% 40%, color-mix(in srgb, var(--c, #555) 16%, #0d0b10) 0%, #0b0a0e 80%); border: 1px solid rgba(255, 255, 255, .06); transition: transform .35s ease, box-shadow .35s; }
+.dark .product:hover .arch { box-shadow: 0 0 0 1px color-mix(in srgb, var(--c, #fff) 50%, transparent), 0 24px 60px -20px color-mix(in srgb, var(--c, #000) 70%, transparent); }
+.dark .arch img.bottle { transition: transform .45s cubic-bezier(.2, .8, .2, 1); }
+.dark .product:hover .arch img.bottle { transform: translateX(-50%) translateY(-4px) scale(1.04); }
 .dark .arch img.bottle { filter: drop-shadow(0 22px 22px rgba(0, 0, 0, .6)); }
 .dark .pbadge { background: var(--wine); }
 .dark .section--paper { background: #0d0b10; }
@@ -541,3 +544,45 @@ p { margin: 0 0 1em; }
 }
 .dark .entry__img { background: #17151b; }
 .dark .fc__row input:not(.fc__name), .dark .fc__row .fc__name:not([readonly]) { background: #17151b; }
+
+/* Страница вкуса: бутылка на свечении своего цвета, этикетка крупно */
+.pdp-hero { background: radial-gradient(ellipse 55% 70% at 22% 58%, var(--tint, #2a1a22) 0%, transparent 68%); }
+.pdp__visual { width: min(440px, 92%); }
+.gal__stage { display: grid; place-items: center; min-height: min(62vh, 580px); }
+.gal__img { display: block; max-height: min(62vh, 580px); max-width: 100%; width: auto; object-fit: contain; filter: drop-shadow(0 40px 50px rgba(0, 0, 0, .6)); animation: galIn .6s cubic-bezier(.2, .8, .2, 1); }
+.gal__img[hidden] { display: none; }
+.gal__img--label { max-height: min(64vh, 600px); border-radius: 18px; filter: drop-shadow(0 24px 40px rgba(0, 0, 0, .5)); }
+@keyframes galIn { from { opacity: 0; transform: translateY(14px) scale(.98); } }
+.gal__thumbs { display: flex; gap: 10px; justify-content: center; margin-top: 18px; }
+.gal__thumbs button { width: 64px; height: 84px; padding: 6px; border-radius: 12px; border: 1px solid var(--line); background: var(--paper); cursor: pointer; transition: border-color .2s; }
+.gal__thumbs button.is-on, .gal__thumbs button:hover { border-color: var(--ink); }
+.gal__thumbs img { width: 100%; height: 100%; object-fit: contain; }
+.pdp-more { display: grid; grid-template-columns: 1.15fr 1fr; gap: clamp(32px, 6vw, 90px); align-items: start; }
+.pdp-more__h { margin-bottom: 20px; }
+.pdp-more h2 { font-size: clamp(28px, 3vw, 42px); }
+.howto { display: grid; gap: 12px; }
+.howto div { padding: 20px 22px; border: 1px solid var(--line); border-radius: var(--radius); background: var(--paper); }
+.howto b { display: block; margin-bottom: 6px; font: italic 900 20px/1 var(--disp, var(--sans)); text-transform: uppercase; }
+.howto p { margin: 0; color: var(--muted); }
+.narrow { max-width: 860px; }
+.faqx details { border-top: 1px solid var(--line); }
+.faqx details:last-child { border-bottom: 1px solid var(--line); }
+.faqx summary { list-style: none; display: flex; justify-content: space-between; gap: 20px; padding: 20px 0; font-size: 18px; cursor: pointer; }
+.faqx summary::-webkit-details-marker { display: none; }
+.faqx summary::after { content: '+'; color: var(--muted); transition: transform .3s; }
+.faqx details[open] summary::after { transform: rotate(45deg); }
+.faqx p { margin: 0 0 20px; color: var(--muted); max-width: 680px; }
+.seo-block { display: grid; grid-template-columns: 1.15fr 1fr; gap: clamp(32px, 6vw, 90px); align-items: start; }
+.line-nav { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 30px; }
+.line-nav .chip { text-decoration: none; color: inherit; }
+.recipe__base { display: grid; grid-template-columns: 90px 1fr; gap: 18px; align-items: center; margin-top: 30px; }
+.recipe__base .arch { display: block; }
+.recipe__base-name { font: 600 20px/1.2 var(--sans); text-decoration: none; }
+h2.h3 { font-size: 24px; margin-bottom: 10px; }
+.crumbs span { color: var(--muted); }
+@media (max-width: 860px) {
+  .pdp-more, .seo-block { grid-template-columns: 1fr; }
+  .gal__stage { min-height: 0; }
+  .gal__img { max-height: 58vh; }
+  .pdp-hero { background: radial-gradient(ellipse 90% 45% at 50% 30%, var(--tint, #2a1a22) 0%, transparent 70%); }
+}

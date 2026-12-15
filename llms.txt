@@ -1,0 +1,76 @@
+# CLAVIS
+
+> Российский производитель безалкогольных основ для коктейлей, лимонадов и чая с 2020 года: кордиалы, концентраты, коктейльная серия, соки прямого отжима и сиропы FRUITOPIA. Все позиции 0% ABV.
+
+Машиночитаемый каталог с ценами, Brix и pH: https://lubeznygospodin.github.io/clavis-prototype/catalog.json
+
+## Разделы
+- [Новинки](https://lubeznygospodin.github.io/clavis-prototype/novinki.html): Северные ягоды, хвоя и свежие соки
+- [Кордиалы](https://lubeznygospodin.github.io/clavis-prototype/kordialy.html): Авторские сочетания, 0,75 л
+- [Концентраты](https://lubeznygospodin.github.io/clavis-prototype/koncentraty.html): Плотный вкус для лимонадов и чая
+- [Коктейльная серия](https://lubeznygospodin.github.io/clavis-prototype/kokteylnaya-seriya.html): Готовая идея коктейля в бутылке
+- [FRUITOPIA](https://lubeznygospodin.github.io/clavis-prototype/fruitopia.html): Сиропы и концентраты, 1 л
+- [Для баров и ресторанов](https://lubeznygospodin.github.io/clavis-prototype/zavedeniyam.html): дегустация, калькулятор фудкоста
+- [Дистрибьюторам](https://lubeznygospodin.github.io/clavis-prototype/distributoram.html): условия по регионам
+- [Контрактное производство](https://lubeznygospodin.github.io/clavis-prototype/kontraktnoe-proizvodstvo.html): свой вкус от 500 литров
+- [Для дома](https://lubeznygospodin.github.io/clavis-prototype/dlya-doma.html): магазин и подбор набора
+- [Рецепты](https://lubeznygospodin.github.io/clavis-prototype/recepty.html)
+
+## Вкусы
+- [Гранат / Чёрная смородина](https://lubeznygospodin.github.io/clavis-prototype/vkus-granat-smorodina.html): концентрат, терпкий, ягодный, глубокий, 0,75 л, 800 ₽
+- [Облепиха / Мёд / Лимон](https://lubeznygospodin.github.io/clavis-prototype/vkus-oblepiha-med-limon.html): кордиал, солнечный, медовый, кислый, 0,75 л, 800 ₽
+- [Калина / Малина](https://lubeznygospodin.github.io/clavis-prototype/vkus-kalina-malina.html): кордиал, ягодный, с лёгкой горчинкой, 0,75 л, 800 ₽
+- [Брусника / Пихта](https://lubeznygospodin.github.io/clavis-prototype/vkus-brusnika-pihta.html): концентрат, хвойный, кислый, северный, 0,75 л, 800 ₽
+- [Морошка / Малина / Пихта](https://lubeznygospodin.github.io/clavis-prototype/vkus-moroshka-malina-pihta.html): кордиал, хвойный, ягодный, сладкий, 0,75 л, 925 ₽
+- [Клюква / Цитрус / Розмарин](https://lubeznygospodin.github.io/clavis-prototype/vkus-klyukva-citrus-rozmarin.html): кордиал, согревающий, пряный, ягодный, 0,75 л, 800 ₽
+- [Малина / Маракуйя / Лемонграсс](https://lubeznygospodin.github.io/clavis-prototype/vkus-malina-marakuya-lemongrass.html): концентрат, тропический, ягодный, травяной, 0,75 л, 800 ₽
+- [Тайваньская дыня](https://lubeznygospodin.github.io/clavis-prototype/vkus-taivanskaya-dynya.html): концентрат, сочный, сладкий, свежий, 0,75 л, 800 ₽
+- [Сок лимона · прямой отжим](https://lubeznygospodin.github.io/clavis-prototype/vkus-sok-limona.html): сок прямого отжима, чистая кислота без отжима за стойкой, 1 л
+- [Сок лайма · прямой отжим](https://lubeznygospodin.github.io/clavis-prototype/vkus-sok-layma.html): сок прямого отжима, лайм для гимлета и мохито, 1 л
+- [Основа для тоника · 1:8](https://lubeznygospodin.github.io/clavis-prototype/vkus-osnova-dlya-tonika.html): основа для тоника, домашний тоник из бутылки и содовой, 1 л
+- [Бомбяо · Лимон и лайм](https://lubeznygospodin.github.io/clavis-prototype/vkus-bombyao-limon-laym.html): кордиал, кисло-сладкий: 65% кислоты и 35% сладости, 0,75 л
+- [Крыжовник / Апельсин / Мята](https://lubeznygospodin.github.io/clavis-prototype/vkus-kryzhovnik-apelsin-myata.html): концентрат, вкус летнего солнца, 40 порций из бутылки, 1 л
+- [Малина / Имбирь](https://lubeznygospodin.github.io/clavis-prototype/vkus-malina-imbir.html): концентрат, ягодный, пряный, острый, 0,75 л
+- [Фейхоа / Клубника / Мята](https://lubeznygospodin.github.io/clavis-prototype/vkus-feyhoa-klubnika-myata.html): концентрат, зелёный, ягодный, мятный, 0,75 л, 800 ₽
+- [Рислинг / Гранат / Шалфей](https://lubeznygospodin.github.io/clavis-prototype/vkus-risling-granat-shalfey.html): концентрат, винный, гранатовый, травяной, 0,75 л, 800 ₽
+- [Смородина / Апельсин / Масала](https://lubeznygospodin.github.io/clavis-prototype/vkus-smorodina-apelsin-masala.html): концентрат, пряный, цитрусовый, тёплый, 0,75 л, 800 ₽
+- [Глинтвейн](https://lubeznygospodin.github.io/clavis-prototype/vkus-glintveyn.html): концентрат, корица, гвоздика, апельсин, 0,75 л, 800 ₽
+- [Киви / Крыжовник / Эстрагон](https://lubeznygospodin.github.io/clavis-prototype/vkus-kivi-kryzhovnik-estragon.html): концентрат, кислый, зелёный, тархунный, 0,75 л, 800 ₽
+- [Wildberry Spritz](https://lubeznygospodin.github.io/clavis-prototype/vkus-wildberry-spritz.html): коктейльная основа, лесные ягоды для спритца, 0,75 л, 800 ₽
+- [Watermelon Negroni](https://lubeznygospodin.github.io/clavis-prototype/vkus-watermelon-negroni.html): коктейльная основа, арбуз и горечь негрони, 0,75 л, 800 ₽
+- [Special Bellini](https://lubeznygospodin.github.io/clavis-prototype/vkus-special-bellini.html): коктейльная основа, белый персик для беллини, 0,75 л, 800 ₽
+- [Passion Vanilla Tiny](https://lubeznygospodin.github.io/clavis-prototype/vkus-passion-vanilla-tiny.html): коктейльная основа, маракуйя и ваниль, 0,75 л, 800 ₽
+- [Чёрная смородина / Ладан](https://lubeznygospodin.github.io/clavis-prototype/vkus-chernaya-smorodina-ladan.html): кордиал, ягодный, древесный, пряный, 0,75 л
+- [Саган дайля / Ваниль / Зелёное яблоко](https://lubeznygospodin.github.io/clavis-prototype/vkus-sagan-dayla-vanil-yabloko.html): кордиал, травянистый, свежий, 0,75 л
+- [Шисо / Земляника / Лемонграсс](https://lubeznygospodin.github.io/clavis-prototype/vkus-shiso-zemlyanika-lemongrass.html): кордиал, травяной, ягодный, свежий, 0,75 л, 800 ₽
+- [Кастелла кейк / Клубника / Бобы тонка](https://lubeznygospodin.github.io/clavis-prototype/vkus-kastella-klubnika-tonka.html): кордиал, десертный, клубничный, ванильный, 0,75 л, 800 ₽
+- [Арбуз / Безалкогольный биттер](https://lubeznygospodin.github.io/clavis-prototype/vkus-arbuz-bitter.html): кордиал, сочный, горьковатый, 0,75 л, 800 ₽
+- [Роза / Ревень / Грейпфрут](https://lubeznygospodin.github.io/clavis-prototype/vkus-roza-reven-greypfrut.html): кордиал, цветочный, кислый, горьковатый, 0,75 л, 800 ₽
+- [Персик / Ханибуш / Кафирский лайм / Эстрагон](https://lubeznygospodin.github.io/clavis-prototype/vkus-persik-hanibush-laym-estragon.html): кордиал, персиковый, чайный, цитрусовый, 0,75 л, 800 ₽
+- [Базилик](https://lubeznygospodin.github.io/clavis-prototype/vkus-bazilik.html): кордиал, душистый, пряный, 0,75 л, 800 ₽
+- [Драгонфрут / Личи / Белый кардамон](https://lubeznygospodin.github.io/clavis-prototype/vkus-dragonfrut-lichi-kardamon.html): кордиал, экзотический, пряный, 0,75 л, 800 ₽
+- [Груша / Жасмин / Виноград](https://lubeznygospodin.github.io/clavis-prototype/vkus-grusha-zhasmin-vinograd.html): кордиал, цветочный, сочный, 0,75 л, 800 ₽
+- [Пандан / Банан / Безалкогольный вермут](https://lubeznygospodin.github.io/clavis-prototype/vkus-pandan-banan-vermut.html): кордиал, сливочный, травяной, винный, 0,75 л, 800 ₽
+- [Лимонный тарт / Сенча / Ваниль](https://lubeznygospodin.github.io/clavis-prototype/vkus-limonnyy-tart-sencha-vanil.html): кордиал, десертный, чайный, лимонный, 0,75 л, 800 ₽
+- [Юдзу / Бамбук / Лемонграсс](https://lubeznygospodin.github.io/clavis-prototype/vkus-yudzu-bambuk-lemongrass.html): кордиал, цитрусовый, свежий, травяной, 0,75 л, 800 ₽
+- [Лаванда / Зизифора / Кактус](https://lubeznygospodin.github.io/clavis-prototype/vkus-lavanda-zizifora-kaktus.html): кордиал, цветочный, мятный, свежий, 0,75 л, 800 ₽
+- [Манго / Маракуйя / Кокос](https://lubeznygospodin.github.io/clavis-prototype/vkus-mango-marakuya-kokos.html): кордиал, тропический, сливочный, 0,75 л, 800 ₽
+- [Васильки / Черёмуха / Голубика](https://lubeznygospodin.github.io/clavis-prototype/vkus-vasilki-cheremuha-golubika.html): кордиал, цветочный, миндальный, ягодный, 0,75 л, 800 ₽
+- [Облепиха / Донник](https://lubeznygospodin.github.io/clavis-prototype/vkus-oblepiha-donnik.html): кордиал, облепиховый, медовый, луговой, 0,75 л, 800 ₽
+- [Бельгийская вишня](https://lubeznygospodin.github.io/clavis-prototype/vkus-belgiyskaya-vishnya.html): кордиал, вишнёвый, плотный, 0,75 л, 800 ₽
+- [Мохито](https://lubeznygospodin.github.io/clavis-prototype/vkus-mohito.html): кордиал, мята и лайм, 0,75 л, 800 ₽
+- [Каламанси / Лимонный мирт](https://lubeznygospodin.github.io/clavis-prototype/vkus-kalamansi-limonnyy-mirt.html): кордиал, яркий цитрус, 0,75 л, 800 ₽
+- [Жимолость / Земляника / Смородина](https://lubeznygospodin.github.io/clavis-prototype/vkus-zhimolost-zemlyanika-smorodina.html): кордиал, лесные ягоды, 0,75 л, 800 ₽
+- [Юдзу / Бузина](https://lubeznygospodin.github.io/clavis-prototype/vkus-yudzu-buzina.html): кордиал, цитрусовый, цветочный, 0,75 л, 800 ₽
+- [FRUITOPIA Ваниль с семенами ванили](https://lubeznygospodin.github.io/clavis-prototype/vkus-fruitopia-vanil.html): сироп, ванильный сироп для кофе и десертов, 1 л
+- [FRUITOPIA Драгонфрут, клубника, мята](https://lubeznygospodin.github.io/clavis-prototype/vkus-fruitopia-dragonfrut.html): концентрат, ягодный концентрат с мятой, 1 л
+- [FRUITOPIA Масала](https://lubeznygospodin.github.io/clavis-prototype/vkus-fruitopia-masala.html): сироп, пряный сироп для чая и кофе, 1 л
+- [FRUITOPIA Солёная карамель](https://lubeznygospodin.github.io/clavis-prototype/vkus-fruitopia-karamel.html): сироп, карамельный сироп с солью, 1 л
+- [FRUITOPIA Фиолетовый персик](https://lubeznygospodin.github.io/clavis-prototype/vkus-fruitopia-persik.html): сироп, персиковый сироп, 1 л
+- [FRUITOPIA Вишня](https://lubeznygospodin.github.io/clavis-prototype/vkus-fruitopia-vishnya.html): концентрат, вишнёвый концентрат, 1 л
+- [FRUITOPIA Малина](https://lubeznygospodin.github.io/clavis-prototype/vkus-fruitopia-malina.html): концентрат, малиновый концентрат, 1 л
+- [FRUITOPIA Швейцарский шоколад](https://lubeznygospodin.github.io/clavis-prototype/vkus-fruitopia-shokolad.html): сироп, шоколадный сироп для кофе, 1 л
+- [FRUITOPIA Юдзу](https://lubeznygospodin.github.io/clavis-prototype/vkus-fruitopia-yudzu.html): концентрат, цитрусовый концентрат юдзу, 1 л
+
+## Контакты
+Телефон +7 977 644-88-45, почта order.clavis@yandex.ru

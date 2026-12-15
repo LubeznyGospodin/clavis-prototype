@@ -81,14 +81,14 @@ document.addEventListener('DOMContentLoaded', () => {
     const accent = mix(p.color, '#ffffff', 0.2);
     $('#stage').style.setProperty('--accent', accent);
     $('#bg').style.background = `radial-gradient(ellipse 55% 45% at 50% 100%, ${mix(p.color, '#000000', 0.25)} 0%, transparent 70%), radial-gradient(ellipse 90% 80% at 50% 45%, ${mix(p.color, '#000000', 0.72)} 0%, #000 78%)`;
-    const name = $('#heroName'); name.textContent = p.name.replace(/ \/ /g, ' · '); name.href = `tovar.html?id=${p.id}`;
+    const name = $('#heroName'); name.textContent = p.name.replace(/ \/ /g, ' · '); name.href = `${pUrl(p.id)}`;
     range.value = act; range.style.setProperty('--thumb', accent);
     const letters = p.name.toUpperCase().replace(/[^А-ЯЁA-Z]/g, '').slice(0, 10).split('');
     $('#letters').innerHTML = letters.map((c) => `<span>${c}</span>`).join('');
     $('#profTag').textContent = `${TYPE[p.type]} · ${lineName(p.line)}`;
     $('#profName').textContent = p.name.replace(/ \/ /g, ' · ');
     $('#profText').textContent = `${p.profile}. ${family(p.family).name}, ${p.vol}${p.brix ? `, Brix ${p.brix}, pH ${p.ph}` : ''}.`;
-    $('#profLink').href = `tovar.html?id=${p.id}`;
+    $('#profLink').href = `${pUrl(p.id)}`;
     trio();
   }
   $('#prev').addEventListener('click', () => setAct(act - 1));
@@ -159,7 +159,7 @@ document.addEventListener('DOMContentLoaded', () => {
   function trio() {
     const cur = HERO[act];
     const side = TRIO_POOL.filter((p) => p.line !== cur.line && p.id !== cur.id).slice(0, 2);
-    $('#trio').innerHTML = side.map((p, j) => `<a href="tovar.html?id=${p.id}" data-side="${j ? 1 : -1}"><img src="${p.img}" alt="${esc(p.name)}"><span class="trio-lbl">${esc(lineName(p.line))}</span></a>`).join('')
+    $('#trio').innerHTML = side.map((p, j) => `<a href="${pUrl(p.id)}" data-side="${j ? 1 : -1}"><img src="${p.img}" alt="${esc(p.name)}"><span class="trio-lbl">${esc(lineName(p.line))}</span></a>`).join('')
       + `<span class="trio-lbl" id="trioMid">${esc(lineName(cur.line))}</span>`;
   }
 
@@ -245,7 +245,7 @@ document.addEventListener('DOMContentLoaded', () => {
   function drawWave() {
     const lines = LINES.filter((l) => withImg.some((p) => p.line === l.id));
     $('#lineChips').innerHTML = [['', 'Все'], ...lines.map((l) => [l.id, l.name])].map(([id, n]) => `<button type="button" data-wl="${id}" class="${id === wl ? 'is-on' : ''}">${n}</button>`).join('');
-    wave.innerHTML = withImg.filter((p) => !wl || p.line === wl).map((p) => `<a href="tovar.html?id=${p.id}" data-name="${esc(p.name)}"><img src="${p.img}" alt="${esc(p.name)}" loading="lazy"></a>`).join('');
+    wave.innerHTML = withImg.filter((p) => !wl || p.line === wl).map((p) => `<a href="${pUrl(p.id)}" data-name="${esc(p.name)}"><img src="${smImg(p)}" alt="${esc(p.name)}" loading="lazy"></a>`).join('');
     wave.scrollLeft = 0; requestAnimationFrame(shelf);
   }
   $('#lineChips').addEventListener('click', (e) => { const b = e.target.closest('[data-wl]'); if (b) { wl = b.dataset.wl; drawWave(); } });
