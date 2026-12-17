@@ -114,7 +114,7 @@ function partnersImg() {
 
 function recipeCard(r) {
   return `<a class="entry" href="${rUrl(r.id)}"><div class="entry__img"><img src="${r.img}" alt="${esc(r.name)}" loading="lazy"></div>
-    <div class="entry__body"><div class="eyebrow">${KINDS[r.kind]} · ${r.time}</div><h3>${esc(r.name)}</h3><p>${esc(byId(PRODUCTS, r.product).name)}</p></div></a>`;
+    <div class="entry__body"><div class="eyebrow">${KINDS[r.kind]} · ${r.time}</div><h3>${esc(r.name)}</h3><p>${esc(r.base || byId(PRODUCTS, r.product).name)}</p></div></a>`;
 }
 
 function articleCard(a) {
