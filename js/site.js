@@ -8,11 +8,11 @@ const param = (k) => new URLSearchParams(location.search).get(k);
 const byId = (list, id) => list.find((x) => x.id === id);
 const family = (id) => byId(FAMILIES, id);
 const lineName = (id) => byId(LINES, id).name;
-const LINE_PAGE = { new: 'novinki.html', cordial: 'kordialy.html', concentrate: 'koncentraty.html', cocktail: 'kokteylnaya-seriya.html', fruitopia: 'fruitopia.html' };
-const pUrl = (id) => `vkus-${id}.html`;
-const rUrl = (id) => `recept-${id}.html`;
-const aUrl = (id) => `statya-${id}.html`;
-const lineUrl = (id) => LINE_PAGE[id] || `katalog.html?line=${id}`;
+const LINE_PAGE = { new: 'novinki', cordial: 'kordialy', concentrate: 'koncentraty', cocktail: 'kokteylnaya-seriya', fruitopia: 'fruitopia' };
+const pUrl = (id) => `vkus-${id}`;
+const rUrl = (id) => `recept-${id}`;
+const aUrl = (id) => `statya-${id}`;
+const lineUrl = (id) => LINE_PAGE[id] || `katalog?line=${id}`;
 const smImg = (p) => p.img && p.img.replace('img/p/', 'img/p/sm/');
 
 const store = {
@@ -166,31 +166,31 @@ function toast(t) {
 const ICON_CART = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 4h2l2.4 11.2a1.5 1.5 0 0 0 1.5 1.2h8.6a1.5 1.5 0 0 0 1.5-1.1L21 8H6.2"/><circle cx="9.5" cy="20" r="1.2"/><circle cx="17" cy="20" r="1.2"/></svg>';
 
 function header() {
-  const here = location.pathname.split('/').pop() || 'index.html';
+  const here = location.pathname.split('/').pop().replace(/\.html$/, '').replace(/^index$/, '') || './';
   const a = (href, text) => `<a href="${href}"${href === here ? ' aria-current="page"' : ''}>${text}</a>`;
   return `<a class="sr" href="#main">К содержанию</a>
   <header class="top"><div class="wrap top__in">
-    <a href="index.html" aria-label="CLAVIS, на главную"><img class="logo" src="img/logo-${document.body.classList.contains('dark') ? 'white' : 'dark'}.png" alt="CLAVIS"></a>
+    <a href="./" aria-label="CLAVIS, на главную"><img class="logo" src="img/logo-${document.body.classList.contains('dark') ? 'white' : 'dark'}.png" alt="CLAVIS"></a>
     <nav class="nav" aria-label="Главное меню">
       <div class="drop"><button type="button" aria-expanded="false" data-drop>Для бизнеса ▾</button>
         <div class="drop__menu">
-          <a href="zavedeniyam.html">Заведениям<small>Бары, рестораны, кофейни</small></a>
-          <a href="distributoram.html">Дистрибьюторам<small>Условия по региону</small></a>
-          <a href="kontraktnoe-proizvodstvo.html">Контрактное производство<small>Ваш вкус партией от 500 л</small></a>
+          <a href="zavedeniyam">Заведениям<small>Бары, рестораны, кофейни</small></a>
+          <a href="distributoram">Дистрибьюторам<small>Условия по региону</small></a>
+          <a href="kontraktnoe-proizvodstvo">Контрактное производство<small>Ваш вкус партией от 500 л</small></a>
         </div></div>
-      ${a('katalog.html', 'Каталог')}${a('recepty.html', 'Рецепты')}${a('dlya-doma.html', 'Для дома')}${a('zhurnal.html', 'Журнал')}${a('o-kompanii.html', 'О компании')}${a('kontakty.html', 'Контакты')}
+      ${a('katalog', 'Каталог')}${a('recepty', 'Рецепты')}${a('dlya-doma', 'Для дома')}${a('zhurnal', 'Журнал')}${a('o-kompanii', 'О компании')}${a('kontakty', 'Контакты')}
     </nav>
     <div class="top__tools">
-      <a class="icon-btn" href="korzina.html" title="Корзина">${ICON_CART}<span class="t">Корзина</span><span class="badge" data-badge="cart"></span></a>
-      <a class="btn btn--wine btn--sm" href="zavedeniyam.html#form" title="Вкусы, которые вы отметили в каталоге, попадут в заявку">Заказать дегустацию<span class="badge badge--light" data-badge="set"></span></a>
+      <a class="icon-btn" href="korzina" title="Корзина">${ICON_CART}<span class="t">Корзина</span><span class="badge" data-badge="cart"></span></a>
+      <a class="btn btn--wine btn--sm" href="zavedeniyam#form" title="Вкусы, которые вы отметили в каталоге, попадут в заявку">Заказать дегустацию<span class="badge badge--light" data-badge="set"></span></a>
       <button class="icon-btn burger" type="button" aria-label="Меню" aria-expanded="false" data-burger>☰</button>
     </div>
   </div></header>
   <nav class="mnav" aria-label="Мобильное меню">
-    <a href="dlya-biznesa.html">Для бизнеса</a>
-    <a class="sub" href="zavedeniyam.html">Заведениям</a><a class="sub" href="distributoram.html">Дистрибьюторам</a><a class="sub" href="kontraktnoe-proizvodstvo.html">Контрактное производство</a>
-    <a href="katalog.html">Каталог</a><a href="recepty.html">Рецепты</a><a href="dlya-doma.html">Для дома</a><a href="zhurnal.html">Журнал</a><a href="o-kompanii.html">О компании</a><a href="kontakty.html">Контакты</a>
-    <a class="btn btn--wine" href="zavedeniyam.html#form">Заказать дегустацию</a>
+    <a href="dlya-biznesa">Для бизнеса</a>
+    <a class="sub" href="zavedeniyam">Заведениям</a><a class="sub" href="distributoram">Дистрибьюторам</a><a class="sub" href="kontraktnoe-proizvodstvo">Контрактное производство</a>
+    <a href="katalog">Каталог</a><a href="recepty">Рецепты</a><a href="dlya-doma">Для дома</a><a href="zhurnal">Журнал</a><a href="o-kompanii">О компании</a><a href="kontakty">Контакты</a>
+    <a class="btn btn--wine" href="zavedeniyam#form">Заказать дегустацию</a>
   </nav>`;
 }
 
@@ -199,9 +199,9 @@ function footer() {
     <div class="foot__grid">
       <div><img class="logo" src="img/logo-white.png" alt="CLAVIS"><p>Основы для коктейлей, лимонадов и чая. Все позиции 0% ABV. Варим с 2020 года.</p>
         <a href="tel:${CONTACTS.phoneHref}">${CONTACTS.phone}</a><a href="mailto:${CONTACTS.email}">${CONTACTS.email}</a></div>
-      <div><h4>Для бизнеса</h4><a href="zavedeniyam.html">Заведениям</a><a href="distributoram.html">Дистрибьюторам</a><a href="kontraktnoe-proizvodstvo.html">Контрактное производство</a></div>
-      <div><h4>Вкусы</h4><a href="katalog.html">Каталог</a><a href="recepty.html">Рецепты</a><a href="dlya-doma.html">Для дома</a><a href="zhurnal.html">Журнал</a></div>
-      <div><h4>Компания</h4><a href="o-kompanii.html">О компании</a><a href="kontakty.html">Контакты</a><a href="dostavka.html">Доставка и возврат</a><a href="oferta.html">Оферта</a><a href="politika.html">Политика персональных данных</a><a href="soglasie.html">Согласие на обработку</a></div>
+      <div><h4>Для бизнеса</h4><a href="zavedeniyam">Заведениям</a><a href="distributoram">Дистрибьюторам</a><a href="kontraktnoe-proizvodstvo">Контрактное производство</a></div>
+      <div><h4>Вкусы</h4><a href="katalog">Каталог</a><a href="recepty">Рецепты</a><a href="dlya-doma">Для дома</a><a href="zhurnal">Журнал</a></div>
+      <div><h4>Компания</h4><a href="o-kompanii">О компании</a><a href="kontakty">Контакты</a><a href="dostavka">Доставка и возврат</a><a href="oferta">Оферта</a><a href="politika">Политика персональных данных</a><a href="soglasie">Согласие на обработку</a></div>
     </div>
     <div class="foot__legal"><span>© CLAVIS, 2020–2026. Продукция не содержит алкоголя.</span><span>Строки о смешивании с крепким алкоголем адресованы профессионалам 18+.</span></div>
   </div></footer>`;
@@ -212,7 +212,7 @@ function footer() {
 const DIRECTIONS = { venue: 'Заведение', distributor: 'Дистрибьютор', contract: 'Контракт', home: 'Дом', general: 'Вопрос' };
 
 function consentField(id) {
-  return `<label class="check"><input type="checkbox" name="consent" required id="${id}"> <span>Согласен на обработку персональных данных по <a href="politika.html">политике</a> и <a href="soglasie.html">согласию</a></span></label>
+  return `<label class="check"><input type="checkbox" name="consent" required id="${id}"> <span>Согласен на обработку персональных данных по <a href="politika">политике</a> и <a href="soglasie">согласию</a></span></label>
   <label class="check"><input type="checkbox" name="news"> <span>Хочу получать новости и рецепты CLAVIS</span></label>`;
 }
 
@@ -233,7 +233,7 @@ function bindForms() {
     const leads = store.get('clavis_leads', []); leads.push({ subject, ...d, at: new Date().toISOString() }); store.set('clavis_leads', leads);
     send('lead', subject, d);
     try { sessionStorage.setItem('clavis_last', JSON.stringify({ kind: 'lead', subject })); } catch {}
-    location.href = 'spasibo.html';
+    location.href = 'spasibo';
   }));
 }
 

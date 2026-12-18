@@ -5,195 +5,195 @@
 Машиночитаемый каталог с ценами, Brix и pH: https://lubeznygospodin.github.io/clavis-prototype/catalog.json
 
 ## Разделы
-- [Новинки](https://lubeznygospodin.github.io/clavis-prototype/novinki.html): Северные ягоды, хвоя и свежие соки
-- [Кордиалы](https://lubeznygospodin.github.io/clavis-prototype/kordialy.html): Авторские сочетания, 0,75 л
-- [Концентраты](https://lubeznygospodin.github.io/clavis-prototype/koncentraty.html): Плотный вкус для лимонадов и чая
-- [Коктейльная серия](https://lubeznygospodin.github.io/clavis-prototype/kokteylnaya-seriya.html): Готовая идея коктейля в бутылке
-- [FRUITOPIA](https://lubeznygospodin.github.io/clavis-prototype/fruitopia.html): Сиропы и концентраты, 1 л
-- [Для баров и ресторанов](https://lubeznygospodin.github.io/clavis-prototype/zavedeniyam.html): дегустация, калькулятор фудкоста
-- [Дистрибьюторам](https://lubeznygospodin.github.io/clavis-prototype/distributoram.html): условия по регионам
-- [Контрактное производство](https://lubeznygospodin.github.io/clavis-prototype/kontraktnoe-proizvodstvo.html): свой вкус от 500 литров
-- [Для дома](https://lubeznygospodin.github.io/clavis-prototype/dlya-doma.html): магазин и подбор набора
-- [Рецепты](https://lubeznygospodin.github.io/clavis-prototype/recepty.html)
+- [Новинки](https://lubeznygospodin.github.io/clavis-prototype/novinki): Северные ягоды, хвоя и свежие соки
+- [Кордиалы](https://lubeznygospodin.github.io/clavis-prototype/kordialy): Авторские сочетания, 0,75 л
+- [Концентраты](https://lubeznygospodin.github.io/clavis-prototype/koncentraty): Плотный вкус для лимонадов и чая
+- [Коктейльная серия](https://lubeznygospodin.github.io/clavis-prototype/kokteylnaya-seriya): Готовая идея коктейля в бутылке
+- [FRUITOPIA](https://lubeznygospodin.github.io/clavis-prototype/fruitopia): Сиропы и концентраты, 1 л
+- [Для баров и ресторанов](https://lubeznygospodin.github.io/clavis-prototype/zavedeniyam): дегустация, калькулятор фудкоста
+- [Дистрибьюторам](https://lubeznygospodin.github.io/clavis-prototype/distributoram): условия по регионам
+- [Контрактное производство](https://lubeznygospodin.github.io/clavis-prototype/kontraktnoe-proizvodstvo): свой вкус от 500 литров
+- [Для дома](https://lubeznygospodin.github.io/clavis-prototype/dlya-doma): магазин и подбор набора
+- [Рецепты](https://lubeznygospodin.github.io/clavis-prototype/recepty)
 
 ## Вкусы
-- [Гранат / Чёрная смородина](https://lubeznygospodin.github.io/clavis-prototype/vkus-granat-smorodina.html): концентрат, терпкий, ягодный, глубокий, 0,75 л, 800 ₽
-- [Облепиха / Мёд / Лимон](https://lubeznygospodin.github.io/clavis-prototype/vkus-oblepiha-med-limon.html): кордиал, солнечный, медовый, кислый, 0,75 л, 800 ₽
-- [Калина / Малина](https://lubeznygospodin.github.io/clavis-prototype/vkus-kalina-malina.html): кордиал, ягодный, с лёгкой горчинкой, 0,75 л, 800 ₽
-- [Брусника / Пихта](https://lubeznygospodin.github.io/clavis-prototype/vkus-brusnika-pihta.html): концентрат, хвойный, кислый, северный, 0,75 л, 800 ₽
-- [Морошка / Малина / Пихта](https://lubeznygospodin.github.io/clavis-prototype/vkus-moroshka-malina-pihta.html): кордиал, хвойный, ягодный, сладкий, 0,75 л, 925 ₽
-- [Клюква / Цитрус / Розмарин](https://lubeznygospodin.github.io/clavis-prototype/vkus-klyukva-citrus-rozmarin.html): кордиал, согревающий, пряный, ягодный, 0,75 л, 800 ₽
-- [Малина / Маракуйя / Лемонграсс](https://lubeznygospodin.github.io/clavis-prototype/vkus-malina-marakuya-lemongrass.html): концентрат, тропический, ягодный, травяной, 0,75 л, 800 ₽
-- [Тайваньская дыня](https://lubeznygospodin.github.io/clavis-prototype/vkus-taivanskaya-dynya.html): концентрат, сочный, сладкий, свежий, 0,75 л, 800 ₽
-- [Сок лимона · прямой отжим](https://lubeznygospodin.github.io/clavis-prototype/vkus-sok-limona.html): сок прямого отжима, чистая кислота без отжима за стойкой, 1 л
-- [Сок лайма · прямой отжим](https://lubeznygospodin.github.io/clavis-prototype/vkus-sok-layma.html): сок прямого отжима, лайм для гимлета и мохито, 1 л
-- [Основа для тоника · 1:8](https://lubeznygospodin.github.io/clavis-prototype/vkus-osnova-dlya-tonika.html): основа для тоника, домашний тоник из бутылки и содовой, 1 л
-- [Бомбяо · Лимон и лайм](https://lubeznygospodin.github.io/clavis-prototype/vkus-bombyao-limon-laym.html): кордиал, кисло-сладкий: 65% кислоты и 35% сладости, 0,75 л
-- [Крыжовник / Апельсин / Мята](https://lubeznygospodin.github.io/clavis-prototype/vkus-kryzhovnik-apelsin-myata.html): концентрат, вкус летнего солнца, 40 порций из бутылки, 1 л
-- [Малина / Имбирь](https://lubeznygospodin.github.io/clavis-prototype/vkus-malina-imbir.html): концентрат, ягодный, пряный, острый, 0,75 л
-- [Фейхоа / Клубника / Мята](https://lubeznygospodin.github.io/clavis-prototype/vkus-feyhoa-klubnika-myata.html): концентрат, зелёный, ягодный, мятный, 0,75 л, 800 ₽
-- [Рислинг / Гранат / Шалфей](https://lubeznygospodin.github.io/clavis-prototype/vkus-risling-granat-shalfey.html): концентрат, винный, гранатовый, травяной, 0,75 л, 800 ₽
-- [Смородина / Апельсин / Масала](https://lubeznygospodin.github.io/clavis-prototype/vkus-smorodina-apelsin-masala.html): концентрат, пряный, цитрусовый, тёплый, 0,75 л, 800 ₽
-- [Глинтвейн](https://lubeznygospodin.github.io/clavis-prototype/vkus-glintveyn.html): концентрат, корица, гвоздика, апельсин, 0,75 л, 800 ₽
-- [Киви / Крыжовник / Эстрагон](https://lubeznygospodin.github.io/clavis-prototype/vkus-kivi-kryzhovnik-estragon.html): концентрат, кислый, зелёный, тархунный, 0,75 л, 800 ₽
-- [Wildberry Spritz](https://lubeznygospodin.github.io/clavis-prototype/vkus-wildberry-spritz.html): коктейльная основа, лесные ягоды для спритца, 0,75 л, 800 ₽
-- [Watermelon Negroni](https://lubeznygospodin.github.io/clavis-prototype/vkus-watermelon-negroni.html): коктейльная основа, арбуз и горечь негрони, 0,75 л, 800 ₽
-- [Special Bellini](https://lubeznygospodin.github.io/clavis-prototype/vkus-special-bellini.html): коктейльная основа, белый персик для беллини, 0,75 л, 800 ₽
-- [Passion Vanilla Tiny](https://lubeznygospodin.github.io/clavis-prototype/vkus-passion-vanilla-tiny.html): коктейльная основа, маракуйя и ваниль, 0,75 л, 800 ₽
-- [Чёрная смородина / Ладан](https://lubeznygospodin.github.io/clavis-prototype/vkus-chernaya-smorodina-ladan.html): кордиал, ягодный, древесный, пряный, 0,75 л
-- [Саган дайля / Ваниль / Зелёное яблоко](https://lubeznygospodin.github.io/clavis-prototype/vkus-sagan-dayla-vanil-yabloko.html): кордиал, травянистый, свежий, 0,75 л
-- [Шисо / Земляника / Лемонграсс](https://lubeznygospodin.github.io/clavis-prototype/vkus-shiso-zemlyanika-lemongrass.html): кордиал, травяной, ягодный, свежий, 0,75 л, 800 ₽
-- [Кастелла кейк / Клубника / Бобы тонка](https://lubeznygospodin.github.io/clavis-prototype/vkus-kastella-klubnika-tonka.html): кордиал, десертный, клубничный, ванильный, 0,75 л, 800 ₽
-- [Арбуз / Безалкогольный биттер](https://lubeznygospodin.github.io/clavis-prototype/vkus-arbuz-bitter.html): кордиал, сочный, горьковатый, 0,75 л, 800 ₽
-- [Роза / Ревень / Грейпфрут](https://lubeznygospodin.github.io/clavis-prototype/vkus-roza-reven-greypfrut.html): кордиал, цветочный, кислый, горьковатый, 0,75 л, 800 ₽
-- [Персик / Ханибуш / Кафирский лайм / Эстрагон](https://lubeznygospodin.github.io/clavis-prototype/vkus-persik-hanibush-laym-estragon.html): кордиал, персиковый, чайный, цитрусовый, 0,75 л, 800 ₽
-- [Базилик](https://lubeznygospodin.github.io/clavis-prototype/vkus-bazilik.html): кордиал, душистый, пряный, 0,75 л, 800 ₽
-- [Драгонфрут / Личи / Белый кардамон](https://lubeznygospodin.github.io/clavis-prototype/vkus-dragonfrut-lichi-kardamon.html): кордиал, экзотический, пряный, 0,75 л, 800 ₽
-- [Груша / Жасмин / Виноград](https://lubeznygospodin.github.io/clavis-prototype/vkus-grusha-zhasmin-vinograd.html): кордиал, цветочный, сочный, 0,75 л, 800 ₽
-- [Пандан / Банан / Безалкогольный вермут](https://lubeznygospodin.github.io/clavis-prototype/vkus-pandan-banan-vermut.html): кордиал, сливочный, травяной, винный, 0,75 л, 800 ₽
-- [Лимонный тарт / Сенча / Ваниль](https://lubeznygospodin.github.io/clavis-prototype/vkus-limonnyy-tart-sencha-vanil.html): кордиал, десертный, чайный, лимонный, 0,75 л, 800 ₽
-- [Юдзу / Бамбук / Лемонграсс](https://lubeznygospodin.github.io/clavis-prototype/vkus-yudzu-bambuk-lemongrass.html): кордиал, цитрусовый, свежий, травяной, 0,75 л, 800 ₽
-- [Лаванда / Зизифора / Кактус](https://lubeznygospodin.github.io/clavis-prototype/vkus-lavanda-zizifora-kaktus.html): кордиал, цветочный, мятный, свежий, 0,75 л, 800 ₽
-- [Манго / Маракуйя / Кокос](https://lubeznygospodin.github.io/clavis-prototype/vkus-mango-marakuya-kokos.html): кордиал, тропический, сливочный, 0,75 л, 800 ₽
-- [Васильки / Черёмуха / Голубика](https://lubeznygospodin.github.io/clavis-prototype/vkus-vasilki-cheremuha-golubika.html): кордиал, цветочный, миндальный, ягодный, 0,75 л, 800 ₽
-- [Облепиха / Донник](https://lubeznygospodin.github.io/clavis-prototype/vkus-oblepiha-donnik.html): кордиал, облепиховый, медовый, луговой, 0,75 л, 800 ₽
-- [Бельгийская вишня](https://lubeznygospodin.github.io/clavis-prototype/vkus-belgiyskaya-vishnya.html): кордиал, вишнёвый, плотный, 0,75 л, 800 ₽
-- [Мохито](https://lubeznygospodin.github.io/clavis-prototype/vkus-mohito.html): кордиал, мята и лайм, 0,75 л, 800 ₽
-- [Каламанси / Лимонный мирт](https://lubeznygospodin.github.io/clavis-prototype/vkus-kalamansi-limonnyy-mirt.html): кордиал, яркий цитрус, 0,75 л, 800 ₽
-- [Жимолость / Земляника / Смородина](https://lubeznygospodin.github.io/clavis-prototype/vkus-zhimolost-zemlyanika-smorodina.html): кордиал, лесные ягоды, 0,75 л, 800 ₽
-- [Юдзу / Бузина](https://lubeznygospodin.github.io/clavis-prototype/vkus-yudzu-buzina.html): кордиал, цитрусовый, цветочный, 0,75 л, 800 ₽
-- [FRUITOPIA Ваниль с семенами ванили](https://lubeznygospodin.github.io/clavis-prototype/vkus-fruitopia-vanil.html): сироп, ванильный сироп для кофе и десертов, 1 л
-- [FRUITOPIA Драгонфрут, клубника, мята](https://lubeznygospodin.github.io/clavis-prototype/vkus-fruitopia-dragonfrut.html): концентрат, ягодный концентрат с мятой, 1 л
-- [FRUITOPIA Масала](https://lubeznygospodin.github.io/clavis-prototype/vkus-fruitopia-masala.html): сироп, пряный сироп для чая и кофе, 1 л
-- [FRUITOPIA Солёная карамель](https://lubeznygospodin.github.io/clavis-prototype/vkus-fruitopia-karamel.html): сироп, карамельный сироп с солью, 1 л
-- [FRUITOPIA Фиолетовый персик](https://lubeznygospodin.github.io/clavis-prototype/vkus-fruitopia-persik.html): сироп, персиковый сироп, 1 л
-- [FRUITOPIA Вишня](https://lubeznygospodin.github.io/clavis-prototype/vkus-fruitopia-vishnya.html): концентрат, вишнёвый концентрат, 1 л
-- [FRUITOPIA Малина](https://lubeznygospodin.github.io/clavis-prototype/vkus-fruitopia-malina.html): концентрат, малиновый концентрат, 1 л
-- [FRUITOPIA Швейцарский шоколад](https://lubeznygospodin.github.io/clavis-prototype/vkus-fruitopia-shokolad.html): сироп, шоколадный сироп для кофе, 1 л
-- [FRUITOPIA Юдзу](https://lubeznygospodin.github.io/clavis-prototype/vkus-fruitopia-yudzu.html): концентрат, цитрусовый концентрат юдзу, 1 л
+- [Гранат / Чёрная смородина](https://lubeznygospodin.github.io/clavis-prototype/vkus-granat-smorodina): концентрат, терпкий, ягодный, глубокий, 0,75 л, 800 ₽
+- [Облепиха / Мёд / Лимон](https://lubeznygospodin.github.io/clavis-prototype/vkus-oblepiha-med-limon): кордиал, солнечный, медовый, кислый, 0,75 л, 800 ₽
+- [Калина / Малина](https://lubeznygospodin.github.io/clavis-prototype/vkus-kalina-malina): кордиал, ягодный, с лёгкой горчинкой, 0,75 л, 800 ₽
+- [Брусника / Пихта](https://lubeznygospodin.github.io/clavis-prototype/vkus-brusnika-pihta): концентрат, хвойный, кислый, северный, 0,75 л, 800 ₽
+- [Морошка / Малина / Пихта](https://lubeznygospodin.github.io/clavis-prototype/vkus-moroshka-malina-pihta): кордиал, хвойный, ягодный, сладкий, 0,75 л, 925 ₽
+- [Клюква / Цитрус / Розмарин](https://lubeznygospodin.github.io/clavis-prototype/vkus-klyukva-citrus-rozmarin): кордиал, согревающий, пряный, ягодный, 0,75 л, 800 ₽
+- [Малина / Маракуйя / Лемонграсс](https://lubeznygospodin.github.io/clavis-prototype/vkus-malina-marakuya-lemongrass): концентрат, тропический, ягодный, травяной, 0,75 л, 800 ₽
+- [Тайваньская дыня](https://lubeznygospodin.github.io/clavis-prototype/vkus-taivanskaya-dynya): концентрат, сочный, сладкий, свежий, 0,75 л, 800 ₽
+- [Сок лимона · прямой отжим](https://lubeznygospodin.github.io/clavis-prototype/vkus-sok-limona): сок прямого отжима, чистая кислота без отжима за стойкой, 1 л
+- [Сок лайма · прямой отжим](https://lubeznygospodin.github.io/clavis-prototype/vkus-sok-layma): сок прямого отжима, лайм для гимлета и мохито, 1 л
+- [Основа для тоника · 1:8](https://lubeznygospodin.github.io/clavis-prototype/vkus-osnova-dlya-tonika): основа для тоника, домашний тоник из бутылки и содовой, 1 л
+- [Бомбяо · Лимон и лайм](https://lubeznygospodin.github.io/clavis-prototype/vkus-bombyao-limon-laym): кордиал, кисло-сладкий: 65% кислоты и 35% сладости, 0,75 л
+- [Крыжовник / Апельсин / Мята](https://lubeznygospodin.github.io/clavis-prototype/vkus-kryzhovnik-apelsin-myata): концентрат, вкус летнего солнца, 40 порций из бутылки, 1 л
+- [Малина / Имбирь](https://lubeznygospodin.github.io/clavis-prototype/vkus-malina-imbir): концентрат, ягодный, пряный, острый, 0,75 л
+- [Фейхоа / Клубника / Мята](https://lubeznygospodin.github.io/clavis-prototype/vkus-feyhoa-klubnika-myata): концентрат, зелёный, ягодный, мятный, 0,75 л, 800 ₽
+- [Рислинг / Гранат / Шалфей](https://lubeznygospodin.github.io/clavis-prototype/vkus-risling-granat-shalfey): концентрат, винный, гранатовый, травяной, 0,75 л, 800 ₽
+- [Смородина / Апельсин / Масала](https://lubeznygospodin.github.io/clavis-prototype/vkus-smorodina-apelsin-masala): концентрат, пряный, цитрусовый, тёплый, 0,75 л, 800 ₽
+- [Глинтвейн](https://lubeznygospodin.github.io/clavis-prototype/vkus-glintveyn): концентрат, корица, гвоздика, апельсин, 0,75 л, 800 ₽
+- [Киви / Крыжовник / Эстрагон](https://lubeznygospodin.github.io/clavis-prototype/vkus-kivi-kryzhovnik-estragon): концентрат, кислый, зелёный, тархунный, 0,75 л, 800 ₽
+- [Wildberry Spritz](https://lubeznygospodin.github.io/clavis-prototype/vkus-wildberry-spritz): коктейльная основа, лесные ягоды для спритца, 0,75 л, 800 ₽
+- [Watermelon Negroni](https://lubeznygospodin.github.io/clavis-prototype/vkus-watermelon-negroni): коктейльная основа, арбуз и горечь негрони, 0,75 л, 800 ₽
+- [Special Bellini](https://lubeznygospodin.github.io/clavis-prototype/vkus-special-bellini): коктейльная основа, белый персик для беллини, 0,75 л, 800 ₽
+- [Passion Vanilla Tiny](https://lubeznygospodin.github.io/clavis-prototype/vkus-passion-vanilla-tiny): коктейльная основа, маракуйя и ваниль, 0,75 л, 800 ₽
+- [Чёрная смородина / Ладан](https://lubeznygospodin.github.io/clavis-prototype/vkus-chernaya-smorodina-ladan): кордиал, ягодный, древесный, пряный, 0,75 л
+- [Саган дайля / Ваниль / Зелёное яблоко](https://lubeznygospodin.github.io/clavis-prototype/vkus-sagan-dayla-vanil-yabloko): кордиал, травянистый, свежий, 0,75 л
+- [Шисо / Земляника / Лемонграсс](https://lubeznygospodin.github.io/clavis-prototype/vkus-shiso-zemlyanika-lemongrass): кордиал, травяной, ягодный, свежий, 0,75 л, 800 ₽
+- [Кастелла кейк / Клубника / Бобы тонка](https://lubeznygospodin.github.io/clavis-prototype/vkus-kastella-klubnika-tonka): кордиал, десертный, клубничный, ванильный, 0,75 л, 800 ₽
+- [Арбуз / Безалкогольный биттер](https://lubeznygospodin.github.io/clavis-prototype/vkus-arbuz-bitter): кордиал, сочный, горьковатый, 0,75 л, 800 ₽
+- [Роза / Ревень / Грейпфрут](https://lubeznygospodin.github.io/clavis-prototype/vkus-roza-reven-greypfrut): кордиал, цветочный, кислый, горьковатый, 0,75 л, 800 ₽
+- [Персик / Ханибуш / Кафирский лайм / Эстрагон](https://lubeznygospodin.github.io/clavis-prototype/vkus-persik-hanibush-laym-estragon): кордиал, персиковый, чайный, цитрусовый, 0,75 л, 800 ₽
+- [Базилик](https://lubeznygospodin.github.io/clavis-prototype/vkus-bazilik): кордиал, душистый, пряный, 0,75 л, 800 ₽
+- [Драгонфрут / Личи / Белый кардамон](https://lubeznygospodin.github.io/clavis-prototype/vkus-dragonfrut-lichi-kardamon): кордиал, экзотический, пряный, 0,75 л, 800 ₽
+- [Груша / Жасмин / Виноград](https://lubeznygospodin.github.io/clavis-prototype/vkus-grusha-zhasmin-vinograd): кордиал, цветочный, сочный, 0,75 л, 800 ₽
+- [Пандан / Банан / Безалкогольный вермут](https://lubeznygospodin.github.io/clavis-prototype/vkus-pandan-banan-vermut): кордиал, сливочный, травяной, винный, 0,75 л, 800 ₽
+- [Лимонный тарт / Сенча / Ваниль](https://lubeznygospodin.github.io/clavis-prototype/vkus-limonnyy-tart-sencha-vanil): кордиал, десертный, чайный, лимонный, 0,75 л, 800 ₽
+- [Юдзу / Бамбук / Лемонграсс](https://lubeznygospodin.github.io/clavis-prototype/vkus-yudzu-bambuk-lemongrass): кордиал, цитрусовый, свежий, травяной, 0,75 л, 800 ₽
+- [Лаванда / Зизифора / Кактус](https://lubeznygospodin.github.io/clavis-prototype/vkus-lavanda-zizifora-kaktus): кордиал, цветочный, мятный, свежий, 0,75 л, 800 ₽
+- [Манго / Маракуйя / Кокос](https://lubeznygospodin.github.io/clavis-prototype/vkus-mango-marakuya-kokos): кордиал, тропический, сливочный, 0,75 л, 800 ₽
+- [Васильки / Черёмуха / Голубика](https://lubeznygospodin.github.io/clavis-prototype/vkus-vasilki-cheremuha-golubika): кордиал, цветочный, миндальный, ягодный, 0,75 л, 800 ₽
+- [Облепиха / Донник](https://lubeznygospodin.github.io/clavis-prototype/vkus-oblepiha-donnik): кордиал, облепиховый, медовый, луговой, 0,75 л, 800 ₽
+- [Бельгийская вишня](https://lubeznygospodin.github.io/clavis-prototype/vkus-belgiyskaya-vishnya): кордиал, вишнёвый, плотный, 0,75 л, 800 ₽
+- [Мохито](https://lubeznygospodin.github.io/clavis-prototype/vkus-mohito): кордиал, мята и лайм, 0,75 л, 800 ₽
+- [Каламанси / Лимонный мирт](https://lubeznygospodin.github.io/clavis-prototype/vkus-kalamansi-limonnyy-mirt): кордиал, яркий цитрус, 0,75 л, 800 ₽
+- [Жимолость / Земляника / Смородина](https://lubeznygospodin.github.io/clavis-prototype/vkus-zhimolost-zemlyanika-smorodina): кордиал, лесные ягоды, 0,75 л, 800 ₽
+- [Юдзу / Бузина](https://lubeznygospodin.github.io/clavis-prototype/vkus-yudzu-buzina): кордиал, цитрусовый, цветочный, 0,75 л, 800 ₽
+- [FRUITOPIA Ваниль с семенами ванили](https://lubeznygospodin.github.io/clavis-prototype/vkus-fruitopia-vanil): сироп, ванильный сироп для кофе и десертов, 1 л
+- [FRUITOPIA Драгонфрут, клубника, мята](https://lubeznygospodin.github.io/clavis-prototype/vkus-fruitopia-dragonfrut): концентрат, ягодный концентрат с мятой, 1 л
+- [FRUITOPIA Масала](https://lubeznygospodin.github.io/clavis-prototype/vkus-fruitopia-masala): сироп, пряный сироп для чая и кофе, 1 л
+- [FRUITOPIA Солёная карамель](https://lubeznygospodin.github.io/clavis-prototype/vkus-fruitopia-karamel): сироп, карамельный сироп с солью, 1 л
+- [FRUITOPIA Фиолетовый персик](https://lubeznygospodin.github.io/clavis-prototype/vkus-fruitopia-persik): сироп, персиковый сироп, 1 л
+- [FRUITOPIA Вишня](https://lubeznygospodin.github.io/clavis-prototype/vkus-fruitopia-vishnya): концентрат, вишнёвый концентрат, 1 л
+- [FRUITOPIA Малина](https://lubeznygospodin.github.io/clavis-prototype/vkus-fruitopia-malina): концентрат, малиновый концентрат, 1 л
+- [FRUITOPIA Швейцарский шоколад](https://lubeznygospodin.github.io/clavis-prototype/vkus-fruitopia-shokolad): сироп, шоколадный сироп для кофе, 1 л
+- [FRUITOPIA Юдзу](https://lubeznygospodin.github.io/clavis-prototype/vkus-fruitopia-yudzu): концентрат, цитрусовый концентрат юдзу, 1 л
 
 ## Журнал
-- [Какой кордиал купить для коктейлей: гид 2026](https://lubeznygospodin.github.io/clavis-prototype/statya-kakoj-kordial-kupit.html): Для коктейлей берите кордиал с pH 2–3 и Brix 30–50. CLAVIS варит такие кордиалы без алкоголя: бутылка 0,75 л за 800 ₽ даёт 25 порций по 30 мл.
-- [Лаймовый кордиал: чем заменить Rose's в гимлете](https://lubeznygospodin.github.io/clavis-prototype/statya-laymovyj-kordial.html): Rose's в России редкость. Гимлет соберите на соке лайма CLAVIS с сиропом или на кордиале «Бомбяо · Лимон и лайм», для твиста возьмите юдзу или каламанси.
-- [Основа для лимонада в кафе: себестоимость и вкус](https://lubeznygospodin.github.io/clavis-prototype/statya-osnova-dlya-limonada.html): Для лимонада в кафе берите концентрат CLAVIS: 50 мл на стакан с содовой. Бутылка 0,75 л за 800 ₽ даёт 15 стаканов, основа в каждом стоит 53 ₽.
-- [Безалкогольный негрони: чем заменить кампари и вермут](https://lubeznygospodin.github.io/clavis-prototype/statya-bezalkogolnyj-negroni.html): Кампари и вермут в безалкогольном негрони заменит основа CLAVIS Watermelon Negroni: 30 мл на 90 мл содовой или тоника. Бутылка за 800 ₽ даёт 25 порций.
-- [Кордиал или сироп: что брать бару в 2026](https://lubeznygospodin.github.io/clavis-prototype/statya-kordial-ili-sirop.html): Для коктейлей и лимонадов бару нужен кордиал: кислота уже в бутылке. Для кофе берите сироп, у FRUITOPIA порция 20 мл, и литр даёт 50 порций.
-- [Сколько стоит порция коктейля на основе CLAVIS](https://lubeznygospodin.github.io/clavis-prototype/statya-sebestoimost-porcii.html): Считаем себестоимость на реальных цифрах: цена бутылки, закладка и число порций.
-- [Одна бутылка на весь праздник](https://lubeznygospodin.github.io/clavis-prototype/statya-odna-butylka-na-prazdnik.html): Лимонад детям и хайбол взрослым из одного кордиала за две минуты.
-- [Новинки: северные ягоды и хвоя](https://lubeznygospodin.github.io/clavis-prototype/statya-novinki.html): Одиннадцать новых позиций: концентраты, кордиалы, соки прямого отжима и основа для тоника.
-- [Апероль шприц: состав, вкус и безалкогольный спритц](https://lubeznygospodin.github.io/clavis-prototype/statya-aperol-shpric.html): Из чего состоит апероль шприц, какой у него вкус и как собрать дома ягодный спритц без алкоголя на основе CLAVIS.
-- [Безалкогольный глинтвейн: 5 рецептов в домашних условиях](https://lubeznygospodin.github.io/clavis-prototype/statya-bezalkogolnyj-glintvejn-recepty.html): Пять рецептов безалкогольного глинтвейна: на виноградном, вишнёвом и гранатовом соке, на чае и за 5 минут на готовой основе CLAVIS.
-- [Грог: классический и безалкогольный рецепт](https://lubeznygospodin.github.io/clavis-prototype/statya-grog-recept.html): Грог вы сварите за пять минут, а греет он не хуже глинтвейна. Классика с ромом, безалкогольная версия и грог на сиропе CLAVIS.
-- [Какие сиропы нужны для коктейлей](https://lubeznygospodin.github.io/clavis-prototype/statya-kakie-siropy-nuzhny-dlya-koktejlej.html): Какие сиропы для коктейлей держать дома и в баре, а без каких легко обойтись. Базовый набор, пропорции для классики и сроки хранения.
-- [Кордиал своими руками или готовый: что выгоднее](https://lubeznygospodin.github.io/clavis-prototype/statya-kordial-svoimi-rukami.html): Рабочий рецепт домашнего лаймового кордиала, подсчёт времени и честное сравнение с готовым кордиалом CLAVIS по сроку, вкусу и выходу.
-- [Коктейль Негрони: состав, вкус и рецепт](https://lubeznygospodin.github.io/clavis-prototype/statya-negroni-recept.html): Из чего состоит негрони, какой у него вкус и как приготовить его дома, в том числе без алкоголя на основе CLAVIS Watermelon Negroni.
-- [Пунш: классический и безалкогольный рецепт](https://lubeznygospodin.github.io/clavis-prototype/statya-punsh-recept.html): Из чего состоит пунш и как сварить его на всю компанию: горячий пряный, облепиховый, ягодный и холодный праздничный на сиропах CLAVIS.
-- [Домашний тархун: рецепт лимонада за минуту](https://lubeznygospodin.github.io/clavis-prototype/statya-tarhun-recept.html): Какой вкус у тархуна и как за минуту сделать домашний тархун на сиропе CLAVIS с киви, крыжовником и эстрагоном. Плюс два коктейля.
-- [Коктейль беллини: рецепт классический и безалкогольный](https://lubeznygospodin.github.io/clavis-prototype/statya-bellini-recept.html): Беллини родом из Венеции: персиковое пюре и игристое вино. Готовим его дома с алкоголем и без, плюс персиковый лимонад на каждый день.
-- [Масала чай: состав, вкус и рецепт](https://lubeznygospodin.github.io/clavis-prototype/statya-chaj-masala.html): Пряный индийский чай с молоком согревает лучше пледа. Вот что входит в масала чай и как приготовить его дома за пару минут.
-- [Имбирный чай: рецепт в домашних условиях](https://lubeznygospodin.github.io/clavis-prototype/statya-imbirnyj-chaj.html): Имбирный чай греет зимой и жжёт в послевкусии. Как заварить его из свежего корня и как сделать ягодный вариант за минуту.
-- [Кофе с сиропом: сколько добавлять и какой выбрать](https://lubeznygospodin.github.io/clavis-prototype/statya-kofe-s-siropom.html): Сироп делает привычный кофе десертным или пряным. Сколько его добавлять, какой вкус взять к латте или рафу и сколько калорий он прибавит.
-- [Мохито: рецепт классический и безалкогольный](https://lubeznygospodin.github.io/clavis-prototype/statya-mohito-recept.html): Лайм, мята, сладость и пузырьки. Мохито легко приготовить дома на основе CLAVIS: классический с ромом или безалкогольный.
-- [Новогодние коктейли: 10 рецептов с алкоголем и без](https://lubeznygospodin.github.io/clavis-prototype/statya-novogodnie-koktejli.html): Шесть рецептов с алкоголем, три безалкогольных и горячий глинтвейн на финал. Каждый коктейль вы соберёте из двух-трёх ингредиентов прямо в бокале.
-- [Раф кофе: что это, состав и рецепт](https://lubeznygospodin.github.io/clavis-prototype/statya-raf-kofe.html): Сливочный кофе с ванилью родом из Москвы давно стал классикой наших кофеен. Чем раф отличается от латте и как приготовить его дома в трёх вкусах.
-- [Безалкогольные коктейли с сиропом: 10 рецептов](https://lubeznygospodin.github.io/clavis-prototype/statya-bezalkogolnye-koktejli-s-siropom.html): Десять безалкогольных коктейлей на кордиалах CLAVIS от наших барменов и простая формула, по которой вы соберёте свой.
-- [Чай с облепихой: рецепт в домашних условиях](https://lubeznygospodin.github.io/clavis-prototype/statya-chaj-s-oblepihoj.html): Как заварить чай с облепихой дома по классике и как приготовить его за минуту на основе CLAVIS «Облепиха / Мёд / Лимон».
-- [Кафирский лайм: что это и как использовать в коктейлях](https://lubeznygospodin.github.io/clavis-prototype/statya-kafirskij-lajm.html): Чем кафирский лайм отличается от обычного, как пахнут его листья и как добавить их в коктейли, лимонады и холодный чай.
-- [Коктейли с джином: простые рецепты](https://lubeznygospodin.github.io/clavis-prototype/statya-koktejli-s-dzhinom.html): Джин-тоник, хайболы и негрони на основах CLAVIS: простые коктейли с джином, которые вы соберёте дома за пару минут.
-- [Морс: рецепт в домашних условиях](https://lubeznygospodin.github.io/clavis-prototype/statya-mors-recept.html): Как сварить морс дома по классике и как сделать клюквенный, калиновый или ягодный морс за минуту без варки и процеживания.
-- [Порнстар мартини: рецепт, состав и как пить](https://lubeznygospodin.github.io/clavis-prototype/statya-pornstar-martini-recept.html): Что такое порнстар мартини, как его правильно пить и как приготовить дома на основе CLAVIS Passion Vanilla Tiny, с алкоголем и без.
-- [Спритц: состав, вкус и рецепт коктейля](https://lubeznygospodin.github.io/clavis-prototype/statya-spritc-recept.html): Из чего состоит спритц, какой у него вкус и как приготовить его дома на основе CLAVIS Wildberry Spritz, с алкоголем и без.
+- [Какой кордиал купить для коктейлей: гид 2026](https://lubeznygospodin.github.io/clavis-prototype/statya-kakoj-kordial-kupit): Для коктейлей берите кордиал с pH 2–3 и Brix 30–50. CLAVIS варит такие кордиалы без алкоголя: бутылка 0,75 л за 800 ₽ даёт 25 порций по 30 мл.
+- [Лаймовый кордиал: чем заменить Rose's в гимлете](https://lubeznygospodin.github.io/clavis-prototype/statya-laymovyj-kordial): Rose's в России редкость. Гимлет соберите на соке лайма CLAVIS с сиропом или на кордиале «Бомбяо · Лимон и лайм», для твиста возьмите юдзу или каламанси.
+- [Основа для лимонада в кафе: себестоимость и вкус](https://lubeznygospodin.github.io/clavis-prototype/statya-osnova-dlya-limonada): Для лимонада в кафе берите концентрат CLAVIS: 50 мл на стакан с содовой. Бутылка 0,75 л за 800 ₽ даёт 15 стаканов, основа в каждом стоит 53 ₽.
+- [Безалкогольный негрони: чем заменить кампари и вермут](https://lubeznygospodin.github.io/clavis-prototype/statya-bezalkogolnyj-negroni): Кампари и вермут в безалкогольном негрони заменит основа CLAVIS Watermelon Negroni: 30 мл на 90 мл содовой или тоника. Бутылка за 800 ₽ даёт 25 порций.
+- [Кордиал или сироп: что брать бару в 2026](https://lubeznygospodin.github.io/clavis-prototype/statya-kordial-ili-sirop): Для коктейлей и лимонадов бару нужен кордиал: кислота уже в бутылке. Для кофе берите сироп, у FRUITOPIA порция 20 мл, и литр даёт 50 порций.
+- [Сколько стоит порция коктейля на основе CLAVIS](https://lubeznygospodin.github.io/clavis-prototype/statya-sebestoimost-porcii): Считаем себестоимость на реальных цифрах: цена бутылки, закладка и число порций.
+- [Одна бутылка на весь праздник](https://lubeznygospodin.github.io/clavis-prototype/statya-odna-butylka-na-prazdnik): Лимонад детям и хайбол взрослым из одного кордиала за две минуты.
+- [Новинки: северные ягоды и хвоя](https://lubeznygospodin.github.io/clavis-prototype/statya-novinki): Одиннадцать новых позиций: концентраты, кордиалы, соки прямого отжима и основа для тоника.
+- [Апероль шприц: состав, вкус и безалкогольный спритц](https://lubeznygospodin.github.io/clavis-prototype/statya-aperol-shpric): Из чего состоит апероль шприц, какой у него вкус и как собрать дома ягодный спритц без алкоголя на основе CLAVIS.
+- [Безалкогольный глинтвейн: 5 рецептов в домашних условиях](https://lubeznygospodin.github.io/clavis-prototype/statya-bezalkogolnyj-glintvejn-recepty): Пять рецептов безалкогольного глинтвейна: на виноградном, вишнёвом и гранатовом соке, на чае и за 5 минут на готовой основе CLAVIS.
+- [Грог: классический и безалкогольный рецепт](https://lubeznygospodin.github.io/clavis-prototype/statya-grog-recept): Грог вы сварите за пять минут, а греет он не хуже глинтвейна. Классика с ромом, безалкогольная версия и грог на сиропе CLAVIS.
+- [Какие сиропы нужны для коктейлей](https://lubeznygospodin.github.io/clavis-prototype/statya-kakie-siropy-nuzhny-dlya-koktejlej): Какие сиропы для коктейлей держать дома и в баре, а без каких легко обойтись. Базовый набор, пропорции для классики и сроки хранения.
+- [Кордиал своими руками или готовый: что выгоднее](https://lubeznygospodin.github.io/clavis-prototype/statya-kordial-svoimi-rukami): Рабочий рецепт домашнего лаймового кордиала, подсчёт времени и честное сравнение с готовым кордиалом CLAVIS по сроку, вкусу и выходу.
+- [Коктейль Негрони: состав, вкус и рецепт](https://lubeznygospodin.github.io/clavis-prototype/statya-negroni-recept): Из чего состоит негрони, какой у него вкус и как приготовить его дома, в том числе без алкоголя на основе CLAVIS Watermelon Negroni.
+- [Пунш: классический и безалкогольный рецепт](https://lubeznygospodin.github.io/clavis-prototype/statya-punsh-recept): Из чего состоит пунш и как сварить его на всю компанию: горячий пряный, облепиховый, ягодный и холодный праздничный на сиропах CLAVIS.
+- [Домашний тархун: рецепт лимонада за минуту](https://lubeznygospodin.github.io/clavis-prototype/statya-tarhun-recept): Какой вкус у тархуна и как за минуту сделать домашний тархун на сиропе CLAVIS с киви, крыжовником и эстрагоном. Плюс два коктейля.
+- [Коктейль беллини: рецепт классический и безалкогольный](https://lubeznygospodin.github.io/clavis-prototype/statya-bellini-recept): Беллини родом из Венеции: персиковое пюре и игристое вино. Готовим его дома с алкоголем и без, плюс персиковый лимонад на каждый день.
+- [Масала чай: состав, вкус и рецепт](https://lubeznygospodin.github.io/clavis-prototype/statya-chaj-masala): Пряный индийский чай с молоком согревает лучше пледа. Вот что входит в масала чай и как приготовить его дома за пару минут.
+- [Имбирный чай: рецепт в домашних условиях](https://lubeznygospodin.github.io/clavis-prototype/statya-imbirnyj-chaj): Имбирный чай греет зимой и жжёт в послевкусии. Как заварить его из свежего корня и как сделать ягодный вариант за минуту.
+- [Кофе с сиропом: сколько добавлять и какой выбрать](https://lubeznygospodin.github.io/clavis-prototype/statya-kofe-s-siropom): Сироп делает привычный кофе десертным или пряным. Сколько его добавлять, какой вкус взять к латте или рафу и сколько калорий он прибавит.
+- [Мохито: рецепт классический и безалкогольный](https://lubeznygospodin.github.io/clavis-prototype/statya-mohito-recept): Лайм, мята, сладость и пузырьки. Мохито легко приготовить дома на основе CLAVIS: классический с ромом или безалкогольный.
+- [Новогодние коктейли: 10 рецептов с алкоголем и без](https://lubeznygospodin.github.io/clavis-prototype/statya-novogodnie-koktejli): Шесть рецептов с алкоголем, три безалкогольных и горячий глинтвейн на финал. Каждый коктейль вы соберёте из двух-трёх ингредиентов прямо в бокале.
+- [Раф кофе: что это, состав и рецепт](https://lubeznygospodin.github.io/clavis-prototype/statya-raf-kofe): Сливочный кофе с ванилью родом из Москвы давно стал классикой наших кофеен. Чем раф отличается от латте и как приготовить его дома в трёх вкусах.
+- [Безалкогольные коктейли с сиропом: 10 рецептов](https://lubeznygospodin.github.io/clavis-prototype/statya-bezalkogolnye-koktejli-s-siropom): Десять безалкогольных коктейлей на кордиалах CLAVIS от наших барменов и простая формула, по которой вы соберёте свой.
+- [Чай с облепихой: рецепт в домашних условиях](https://lubeznygospodin.github.io/clavis-prototype/statya-chaj-s-oblepihoj): Как заварить чай с облепихой дома по классике и как приготовить его за минуту на основе CLAVIS «Облепиха / Мёд / Лимон».
+- [Кафирский лайм: что это и как использовать в коктейлях](https://lubeznygospodin.github.io/clavis-prototype/statya-kafirskij-lajm): Чем кафирский лайм отличается от обычного, как пахнут его листья и как добавить их в коктейли, лимонады и холодный чай.
+- [Коктейли с джином: простые рецепты](https://lubeznygospodin.github.io/clavis-prototype/statya-koktejli-s-dzhinom): Джин-тоник, хайболы и негрони на основах CLAVIS: простые коктейли с джином, которые вы соберёте дома за пару минут.
+- [Морс: рецепт в домашних условиях](https://lubeznygospodin.github.io/clavis-prototype/statya-mors-recept): Как сварить морс дома по классике и как сделать клюквенный, калиновый или ягодный морс за минуту без варки и процеживания.
+- [Порнстар мартини: рецепт, состав и как пить](https://lubeznygospodin.github.io/clavis-prototype/statya-pornstar-martini-recept): Что такое порнстар мартини, как его правильно пить и как приготовить дома на основе CLAVIS Passion Vanilla Tiny, с алкоголем и без.
+- [Спритц: состав, вкус и рецепт коктейля](https://lubeznygospodin.github.io/clavis-prototype/statya-spritc-recept): Из чего состоит спритц, какой у него вкус и как приготовить его дома на основе CLAVIS Wildberry Spritz, с алкоголем и без.
 
 ## Рецепты
-- [Юдзу-хайбол](https://lubeznygospodin.github.io/clavis-prototype/recept-yudzu-highball.html): коктейль, основа CLAVIS Юдзу / Бамбук / Лемонграсс
-- [Шисо в купе](https://lubeznygospodin.github.io/clavis-prototype/recept-shiso-spark.html): моктейль, основа CLAVIS Шисо / Земляника / Лемонграсс
-- [Манго на кокосовой воде](https://lubeznygospodin.github.io/clavis-prototype/recept-mango-coconut.html): моктейль, основа CLAVIS Манго / Маракуйя / Кокос
-- [Облепиховый лимонад](https://lubeznygospodin.github.io/clavis-prototype/recept-oblepiha-lemonade.html): лимонад, основа CLAVIS Облепиха / Мёд / Лимон
-- [Клюква с тоником](https://lubeznygospodin.github.io/clavis-prototype/recept-klyukva-tonic.html): лимонад, основа CLAVIS Клюква / Цитрус / Розмарин
-- [Розовый сауэр](https://lubeznygospodin.github.io/clavis-prototype/recept-rose-sour.html): коктейль, основа CLAVIS Роза / Ревень / Грейпфрут
-- [Ягодный спритц](https://lubeznygospodin.github.io/clavis-prototype/recept-wildberry-spritz-r.html): коктейль, основа CLAVIS Wildberry Spritz
-- [Беллини без алкоголя](https://lubeznygospodin.github.io/clavis-prototype/recept-bellini-zero.html): моктейль, основа CLAVIS Special Bellini
-- [Арбузный негрони](https://lubeznygospodin.github.io/clavis-prototype/recept-watermelon-negroni-r.html): коктейль, основа CLAVIS Watermelon Negroni
-- [Чай масала со смородиной](https://lubeznygospodin.github.io/clavis-prototype/recept-masala-tea.html): горячий, основа CLAVIS Смородина / Апельсин / Масала
-- [Безалкогольный глинтвейн](https://lubeznygospodin.github.io/clavis-prototype/recept-glintveyn-zero.html): горячий, основа CLAVIS Глинтвейн
-- [Вишнёвый хайбол](https://lubeznygospodin.github.io/clavis-prototype/recept-vishnya-highball.html): коктейль, основа CLAVIS Бельгийская вишня
-- [Безалкогольный хайбол «Арбуз»](https://lubeznygospodin.github.io/clavis-prototype/recept-bezalkogolnyj-hajbol-arbuz.html): моктейль, основа CLAVIS «Арбуз / Безалкогольный биттер»
-- [Безалкогольный хайбол «Груша»](https://lubeznygospodin.github.io/clavis-prototype/recept-bezalkogolnyj-hajbol-grusha.html): моктейль, основа CLAVIS «Груша / Жасмин / Виноград»
-- [Безалкогольный хайбол «Клюква»](https://lubeznygospodin.github.io/clavis-prototype/recept-bezalkogolnyj-hajbol-klyukva.html): моктейль, основа CLAVIS «Клюква / Цитрус / Розмарин»
-- [Безалкогольный хайбол «Лимонный мирт» с тоником](https://lubeznygospodin.github.io/clavis-prototype/recept-bezalkogolnyj-hajbol-limonnyj-mirt-s-tonikom.html): моктейль, основа CLAVIS «Лимонный мирт / Иланг-иланг / Вербена»
-- [Безалкогольный хайбол «Персик»](https://lubeznygospodin.github.io/clavis-prototype/recept-bezalkogolnyj-hajbol-persik.html): моктейль, основа CLAVIS «Персик / Ханибуш / Лайм / Эстрагон»
-- [Безалкогольный хайбол «Шисо»](https://lubeznygospodin.github.io/clavis-prototype/recept-bezalkogolnyj-hajbol-shiso.html): моктейль, основа CLAVIS «Шисо / Земляника / Лемонграсс»
-- [Безалкогольный хайбол «Юдзу»](https://lubeznygospodin.github.io/clavis-prototype/recept-bezalkogolnyj-hajbol-yudzu.html): моктейль, основа CLAVIS «Юдзу / Бамбук / Лемонграсс»
-- [Безалкогольный коктейль «Чёрная смородина» с безалкогольным вином](https://lubeznygospodin.github.io/clavis-prototype/recept-bezalkogolnyj-koktejl-chernaya-smorodina-s-bezalkogolnym-vinom.html): моктейль, основа CLAVIS «Чёрная смородина \ Ладан»
-- [Безалкогольный коктейль «Лимонный тарт»](https://lubeznygospodin.github.io/clavis-prototype/recept-bezalkogolnyj-koktejl-limonnyj-tart.html): моктейль, основа CLAVIS «Лимонный тарт / Сенча / Ваниль»
-- [Безалкогольный коктейль «Пандан»](https://lubeznygospodin.github.io/clavis-prototype/recept-bezalkogolnyj-koktejl-pandan.html): моктейль, основа CLAVIS «Пандан / Банан / Безалкогольный вермут»
-- [Безалкогольный спритц «Драгонфрут»](https://lubeznygospodin.github.io/clavis-prototype/recept-bezalkogolnyj-spritc-dragonfrut.html): моктейль, основа CLAVIS «Драгонфрут / Личи / Белый кардамон»
-- [Безалкогольный спритц «Кастелла кейк»](https://lubeznygospodin.github.io/clavis-prototype/recept-bezalkogolnyj-spritc-kastella-kejk.html): моктейль, основа CLAVIS «Кастелла кейк / Клубника / Бобы тонка»
-- [Безалкогольный спритц «Лаванда»](https://lubeznygospodin.github.io/clavis-prototype/recept-bezalkogolnyj-spritc-lavanda.html): моктейль, основа CLAVIS «Лаванда / Зизифора / Кактус»
-- [Безалкогольный спритц «Мандарин»](https://lubeznygospodin.github.io/clavis-prototype/recept-bezalkogolnyj-spritc-mandarin.html): моктейль, основа CLAVIS «Мандарин / Безалкогольный биттер»
-- [Безалкогольный спритц «Манго»](https://lubeznygospodin.github.io/clavis-prototype/recept-bezalkogolnyj-spritc-mango.html): моктейль, основа CLAVIS «Манго / Маракуйя / Кокос»
-- [Безалкогольный спритц «Роза»](https://lubeznygospodin.github.io/clavis-prototype/recept-bezalkogolnyj-spritc-roza.html): моктейль, основа CLAVIS «Роза / Ревень / Грейпфрут»
-- [Безалкогольный спритц «Саган дайля»](https://lubeznygospodin.github.io/clavis-prototype/recept-bezalkogolnyj-spritc-sagan-dajlya.html): моктейль, основа CLAVIS «Саган дайля / Ваниль / Зеленое яблоко»
-- [Безалкогольный спритц «Васильки»](https://lubeznygospodin.github.io/clavis-prototype/recept-bezalkogolnyj-spritc-vasilki.html): моктейль, основа CLAVIS «Васильки / Черемуха / Голубика»
-- [Хайбол «Арбуз» с текилой](https://lubeznygospodin.github.io/clavis-prototype/recept-hajbol-arbuz-s-tekiloj.html): коктейль, основа CLAVIS «Арбуз / Безалкогольный биттер»
-- [Хайбол «Груша» с грушевой водкой](https://lubeznygospodin.github.io/clavis-prototype/recept-hajbol-grusha-s-grushevoj-vodkoj.html): коктейль, основа CLAVIS «Груша / Жасмин / Виноград»
-- [Хайбол «Лаванда» с текилой](https://lubeznygospodin.github.io/clavis-prototype/recept-hajbol-lavanda-s-tekiloj.html): коктейль, основа CLAVIS «Лаванда / Зизифора / Кактус»
-- [Хайбол «Лимонный мирт» с ракией](https://lubeznygospodin.github.io/clavis-prototype/recept-hajbol-limonnyj-mirt-s-rakiej.html): коктейль, основа CLAVIS «Лимонный мирт / Иланг-иланг / Вербена»
-- [Хайбол «Лимонный тарт» с джином](https://lubeznygospodin.github.io/clavis-prototype/recept-hajbol-limonnyj-tart-s-dzhinom.html): коктейль, основа CLAVIS «Лимонный тарт / Сенча / Ваниль»
-- [Хайбол «Мандарин» с джином](https://lubeznygospodin.github.io/clavis-prototype/recept-hajbol-mandarin-s-dzhinom.html): коктейль, основа CLAVIS «Мандарин / Безалкогольный биттер»
-- [Хайбол «Морошка» с водкой](https://lubeznygospodin.github.io/clavis-prototype/recept-hajbol-moroshka-s-vodkoj.html): коктейль, основа CLAVIS «Морошка / Малина / Пихта»
-- [Хайбол «Пандан» с ромом](https://lubeznygospodin.github.io/clavis-prototype/recept-hajbol-pandan-s-romom.html): коктейль, основа CLAVIS «Пандан / Банан / Безалкогольный вермут»
-- [Хайбол «Персик» с виски](https://lubeznygospodin.github.io/clavis-prototype/recept-hajbol-persik-s-viski.html): коктейль, основа CLAVIS «Персик / Ханибуш / Лайм / Эстрагон»
-- [Хайбол «Роза» с джином](https://lubeznygospodin.github.io/clavis-prototype/recept-hajbol-roza-s-dzhinom.html): коктейль, основа CLAVIS «Роза / Ревень / Грейпфрут»
-- [Хайбол «Роза» с текилой](https://lubeznygospodin.github.io/clavis-prototype/recept-hajbol-roza-s-tekiloj.html): коктейль, основа CLAVIS «Роза / Ревень / Грейпфрут»
-- [Коктейль «Арбуз» с джином](https://lubeznygospodin.github.io/clavis-prototype/recept-koktejl-arbuz-s-dzhinom.html): коктейль, основа CLAVIS «Арбуз / Безалкогольный биттер»
-- [Коктейль «Чёрная смородина» с джином](https://lubeznygospodin.github.io/clavis-prototype/recept-koktejl-chernaya-smorodina-s-dzhinom.html): коктейль, основа CLAVIS «Чёрная смородина \ Ладан»
-- [Коктейль «Чёрная смородина» с ракией и вермутом](https://lubeznygospodin.github.io/clavis-prototype/recept-koktejl-chernaya-smorodina-s-rakiej-i-vermutom.html): коктейль, основа CLAVIS «Чёрная смородина \ Ладан»
-- [Коктейль «Драгонфрут» с джином](https://lubeznygospodin.github.io/clavis-prototype/recept-koktejl-dragonfrut-s-dzhinom.html): коктейль, основа CLAVIS «Драгонфрут / Личи / Белый кардамон»
-- [Коктейль «Фейхоа» с джином](https://lubeznygospodin.github.io/clavis-prototype/recept-koktejl-fejhoa-s-dzhinom.html): коктейль, основа CLAVIS «Фейхоа / Еловые иголки»
-- [Коктейль «Фейхоа» с текилой](https://lubeznygospodin.github.io/clavis-prototype/recept-koktejl-fejhoa-s-tekiloj.html): коктейль, основа CLAVIS «Фейхоа / Еловые иголки»
-- [Коктейль «Фейхоа» с виски](https://lubeznygospodin.github.io/clavis-prototype/recept-koktejl-fejhoa-s-viski.html): коктейль, основа CLAVIS «Фейхоа / Еловые иголки»
-- [Коктейль «Груша» с мескалем](https://lubeznygospodin.github.io/clavis-prototype/recept-koktejl-grusha-s-meskalem.html): коктейль, основа CLAVIS «Груша / Жасмин / Виноград»
-- [Коктейль «Кастелла кейк» с джином](https://lubeznygospodin.github.io/clavis-prototype/recept-koktejl-kastella-kejk-s-dzhinom.html): коктейль, основа CLAVIS «Кастелла кейк / Клубника / Бобы тонка»
-- [Коктейль «Кастелла кейк» с текилой](https://lubeznygospodin.github.io/clavis-prototype/recept-koktejl-kastella-kejk-s-tekiloj.html): коктейль, основа CLAVIS «Кастелла кейк / Клубника / Бобы тонка»
-- [Коктейль «Кастелла кейк» со светлым ромом](https://lubeznygospodin.github.io/clavis-prototype/recept-koktejl-kastella-kejk-so-svetlym-romom.html): коктейль, основа CLAVIS «Кастелла кейк / Клубника / Бобы тонка»
-- [Коктейль «Кинза» с ракией и портвейном](https://lubeznygospodin.github.io/clavis-prototype/recept-koktejl-kinza-s-rakiej-i-portvejnom.html): коктейль, основа CLAVIS «Кинза / Черешня / Конопля»
-- [Коктейль «Кинза» с текилой](https://lubeznygospodin.github.io/clavis-prototype/recept-koktejl-kinza-s-tekiloj.html): коктейль, основа CLAVIS «Кинза / Черешня / Конопля»
-- [Коктейль «Клюква» с джином](https://lubeznygospodin.github.io/clavis-prototype/recept-koktejl-klyukva-s-dzhinom.html): коктейль, основа CLAVIS «Клюква / Цитрус / Розмарин»
-- [Коктейль «Клюква» с водкой](https://lubeznygospodin.github.io/clavis-prototype/recept-koktejl-klyukva-s-vodkoj.html): коктейль, основа CLAVIS «Клюква / Цитрус / Розмарин»
-- [Коктейль «Лаванда» с водкой](https://lubeznygospodin.github.io/clavis-prototype/recept-koktejl-lavanda-s-vodkoj.html): коктейль, основа CLAVIS «Лаванда / Зизифора / Кактус»
-- [Коктейль «Лимонный мирт» с текилой](https://lubeznygospodin.github.io/clavis-prototype/recept-koktejl-limonnyj-mirt-s-tekiloj.html): коктейль, основа CLAVIS «Лимонный мирт / Иланг-иланг / Вербена»
-- [Коктейль «Лимонный тарт» с водкой](https://lubeznygospodin.github.io/clavis-prototype/recept-koktejl-limonnyj-tart-s-vodkoj.html): коктейль, основа CLAVIS «Лимонный тарт / Сенча / Ваниль»
-- [Коктейль «Мандарин» с текилой](https://lubeznygospodin.github.io/clavis-prototype/recept-koktejl-mandarin-s-tekiloj.html): коктейль, основа CLAVIS «Мандарин / Безалкогольный биттер»
-- [Коктейль «Манго» со светлым ромом](https://lubeznygospodin.github.io/clavis-prototype/recept-koktejl-mango-so-svetlym-romom.html): коктейль, основа CLAVIS «Манго / Маракуйя / Кокос»
-- [Коктейль «Морошка» с виски](https://lubeznygospodin.github.io/clavis-prototype/recept-koktejl-moroshka-s-viski.html): коктейль, основа CLAVIS «Морошка / Малина / Пихта»
-- [Коктейль «Пандан» с джином](https://lubeznygospodin.github.io/clavis-prototype/recept-koktejl-pandan-s-dzhinom.html): коктейль, основа CLAVIS «Пандан / Банан / Безалкогольный вермут»
-- [Коктейль «Роза» с джином](https://lubeznygospodin.github.io/clavis-prototype/recept-koktejl-roza-s-dzhinom.html): коктейль, основа CLAVIS «Роза / Ревень / Грейпфрут»
-- [Коктейль «Саган дайля» с джином](https://lubeznygospodin.github.io/clavis-prototype/recept-koktejl-sagan-dajlya-s-dzhinom.html): коктейль, основа CLAVIS «Саган дайля / Ваниль / Зеленое яблоко»
-- [Коктейль «Саган дайля» с водкой](https://lubeznygospodin.github.io/clavis-prototype/recept-koktejl-sagan-dajlya-s-vodkoj.html): коктейль, основа CLAVIS «Саган дайля / Ваниль / Зеленое яблоко»
-- [Коктейль «Шисо» с джином](https://lubeznygospodin.github.io/clavis-prototype/recept-koktejl-shiso-s-dzhinom.html): коктейль, основа CLAVIS «Шисо / Земляника / Лемонграсс»
-- [Коктейль «Шисо» с кальвадосом](https://lubeznygospodin.github.io/clavis-prototype/recept-koktejl-shiso-s-kalvadosom.html): коктейль, основа CLAVIS «Шисо / Земляника / Лемонграсс»
-- [Коктейль «Васильки» с джином и рислингом](https://lubeznygospodin.github.io/clavis-prototype/recept-koktejl-vasilki-s-dzhinom-i-rislingom.html): коктейль, основа CLAVIS «Васильки / Черёмуха / Голубика»
-- [Коктейль «Васильки» с ягодной водкой](https://lubeznygospodin.github.io/clavis-prototype/recept-koktejl-vasilki-s-yagodnoj-vodkoj.html): коктейль, основа CLAVIS «Васильки / Черемуха / Голубика»
-- [Коктейль «Юдзу» с джином](https://lubeznygospodin.github.io/clavis-prototype/recept-koktejl-yudzu-s-dzhinom.html): коктейль, основа CLAVIS «Юдзу / Бамбук / Лемонграсс»
-- [Коктейль «Юдзу» с саке](https://lubeznygospodin.github.io/clavis-prototype/recept-koktejl-yudzu-s-sake.html): коктейль, основа CLAVIS «Юдзу / Бамбук / Лемонграсс»
-- [Лимонад «Чёрная смородина, апельсин и масала»](https://lubeznygospodin.github.io/clavis-prototype/recept-limonad-chernaya-smorodina-apelsin-i-masala.html): лимонад, основа CLAVIS «Чёрная смородина / Апельсин / Масала»
-- [Лимонад «Чёрная смородина, манго и ваниль»](https://lubeznygospodin.github.io/clavis-prototype/recept-limonad-chernaya-smorodina-mango-i-vanil.html): лимонад, основа CLAVIS «Чёрная смородина / Манго / Ваниль»
-- [Лимонад «Киви, крыжовник и эстрагон»](https://lubeznygospodin.github.io/clavis-prototype/recept-limonad-kivi-kryzhovnik-i-estragon.html): лимонад, основа CLAVIS «Киви / Крыжовник / Эстрагон»
-- [Лимонад «Малина и маракуйя»](https://lubeznygospodin.github.io/clavis-prototype/recept-limonad-malina-i-marakujya.html): лимонад, основа CLAVIS «Малина / Маракуйя / Лемонграсс»
-- [Спритц «Арбуз» с игристым](https://lubeznygospodin.github.io/clavis-prototype/recept-spritc-arbuz-s-igristym.html): коктейль, основа CLAVIS «Арбуз / Безалкогольный биттер»
-- [Спритц «Драгонфрут» со светлым ромом](https://lubeznygospodin.github.io/clavis-prototype/recept-spritc-dragonfrut-so-svetlym-romom.html): коктейль, основа CLAVIS «Драгонфрут / Личи / Белый кардамон»
-- [Спритц «Груша» с водкой](https://lubeznygospodin.github.io/clavis-prototype/recept-spritc-grusha-s-vodkoj.html): коктейль, основа CLAVIS «Груша / Жасмин / Виноград»
-- [Спритц «Кинза» с бренди](https://lubeznygospodin.github.io/clavis-prototype/recept-spritc-kinza-s-brendi.html): коктейль, основа CLAVIS «Кинза / Черешня / Конопля»
-- [Спритц «Клюква» со светлым ромом](https://lubeznygospodin.github.io/clavis-prototype/recept-spritc-klyukva-so-svetlym-romom.html): коктейль, основа CLAVIS «Клюква / Цитрус / Розмарин»
-- [Спритц «Лаванда» с джином](https://lubeznygospodin.github.io/clavis-prototype/recept-spritc-lavanda-s-dzhinom.html): коктейль, основа CLAVIS «Лаванда / Зизифора / Кактус»
-- [Спритц «Лимонный мирт» с водкой](https://lubeznygospodin.github.io/clavis-prototype/recept-spritc-limonnyj-mirt-s-vodkoj.html): коктейль, основа CLAVIS «Лимонный мирт / Иланг-иланг / Вербена»
-- [Спритц «Лимонный тарт» с вермутом и игристым](https://lubeznygospodin.github.io/clavis-prototype/recept-spritc-limonnyj-tart-s-vermutom-i-igristym.html): коктейль, основа CLAVIS «Лимонный тарт / Сенча / Ваниль»
-- [Спритц «Мандарин» с водкой](https://lubeznygospodin.github.io/clavis-prototype/recept-spritc-mandarin-s-vodkoj.html): коктейль, основа CLAVIS «Мандарин / Безалкогольный биттер»
-- [Спритц «Манго» с водкой](https://lubeznygospodin.github.io/clavis-prototype/recept-spritc-mango-s-vodkoj.html): коктейль, основа CLAVIS «Манго / Маракуйя / Кокос»
-- [Спритц «Морошка» с джином](https://lubeznygospodin.github.io/clavis-prototype/recept-spritc-moroshka-s-dzhinom.html): коктейль, основа CLAVIS «Морошка / Малина / Пихта»
-- [Спритц «Персик» с ромом](https://lubeznygospodin.github.io/clavis-prototype/recept-spritc-persik-s-romom.html): коктейль, основа CLAVIS «Персик / Ханибуш / Лайм / Эстрагон»
-- [Спритц «Васильки» с джином](https://lubeznygospodin.github.io/clavis-prototype/recept-spritc-vasilki-s-dzhinom.html): коктейль, основа CLAVIS «Васильки / Черемуха / Голубика»
+- [Юдзу-хайбол](https://lubeznygospodin.github.io/clavis-prototype/recept-yudzu-highball): коктейль, основа CLAVIS Юдзу / Бамбук / Лемонграсс
+- [Шисо в купе](https://lubeznygospodin.github.io/clavis-prototype/recept-shiso-spark): моктейль, основа CLAVIS Шисо / Земляника / Лемонграсс
+- [Манго на кокосовой воде](https://lubeznygospodin.github.io/clavis-prototype/recept-mango-coconut): моктейль, основа CLAVIS Манго / Маракуйя / Кокос
+- [Облепиховый лимонад](https://lubeznygospodin.github.io/clavis-prototype/recept-oblepiha-lemonade): лимонад, основа CLAVIS Облепиха / Мёд / Лимон
+- [Клюква с тоником](https://lubeznygospodin.github.io/clavis-prototype/recept-klyukva-tonic): лимонад, основа CLAVIS Клюква / Цитрус / Розмарин
+- [Розовый сауэр](https://lubeznygospodin.github.io/clavis-prototype/recept-rose-sour): коктейль, основа CLAVIS Роза / Ревень / Грейпфрут
+- [Ягодный спритц](https://lubeznygospodin.github.io/clavis-prototype/recept-wildberry-spritz-r): коктейль, основа CLAVIS Wildberry Spritz
+- [Беллини без алкоголя](https://lubeznygospodin.github.io/clavis-prototype/recept-bellini-zero): моктейль, основа CLAVIS Special Bellini
+- [Арбузный негрони](https://lubeznygospodin.github.io/clavis-prototype/recept-watermelon-negroni-r): коктейль, основа CLAVIS Watermelon Negroni
+- [Чай масала со смородиной](https://lubeznygospodin.github.io/clavis-prototype/recept-masala-tea): горячий, основа CLAVIS Смородина / Апельсин / Масала
+- [Безалкогольный глинтвейн](https://lubeznygospodin.github.io/clavis-prototype/recept-glintveyn-zero): горячий, основа CLAVIS Глинтвейн
+- [Вишнёвый хайбол](https://lubeznygospodin.github.io/clavis-prototype/recept-vishnya-highball): коктейль, основа CLAVIS Бельгийская вишня
+- [Безалкогольный хайбол «Арбуз»](https://lubeznygospodin.github.io/clavis-prototype/recept-bezalkogolnyj-hajbol-arbuz): моктейль, основа CLAVIS «Арбуз / Безалкогольный биттер»
+- [Безалкогольный хайбол «Груша»](https://lubeznygospodin.github.io/clavis-prototype/recept-bezalkogolnyj-hajbol-grusha): моктейль, основа CLAVIS «Груша / Жасмин / Виноград»
+- [Безалкогольный хайбол «Клюква»](https://lubeznygospodin.github.io/clavis-prototype/recept-bezalkogolnyj-hajbol-klyukva): моктейль, основа CLAVIS «Клюква / Цитрус / Розмарин»
+- [Безалкогольный хайбол «Лимонный мирт» с тоником](https://lubeznygospodin.github.io/clavis-prototype/recept-bezalkogolnyj-hajbol-limonnyj-mirt-s-tonikom): моктейль, основа CLAVIS «Лимонный мирт / Иланг-иланг / Вербена»
+- [Безалкогольный хайбол «Персик»](https://lubeznygospodin.github.io/clavis-prototype/recept-bezalkogolnyj-hajbol-persik): моктейль, основа CLAVIS «Персик / Ханибуш / Лайм / Эстрагон»
+- [Безалкогольный хайбол «Шисо»](https://lubeznygospodin.github.io/clavis-prototype/recept-bezalkogolnyj-hajbol-shiso): моктейль, основа CLAVIS «Шисо / Земляника / Лемонграсс»
+- [Безалкогольный хайбол «Юдзу»](https://lubeznygospodin.github.io/clavis-prototype/recept-bezalkogolnyj-hajbol-yudzu): моктейль, основа CLAVIS «Юдзу / Бамбук / Лемонграсс»
+- [Безалкогольный коктейль «Чёрная смородина» с безалкогольным вином](https://lubeznygospodin.github.io/clavis-prototype/recept-bezalkogolnyj-koktejl-chernaya-smorodina-s-bezalkogolnym-vinom): моктейль, основа CLAVIS «Чёрная смородина \ Ладан»
+- [Безалкогольный коктейль «Лимонный тарт»](https://lubeznygospodin.github.io/clavis-prototype/recept-bezalkogolnyj-koktejl-limonnyj-tart): моктейль, основа CLAVIS «Лимонный тарт / Сенча / Ваниль»
+- [Безалкогольный коктейль «Пандан»](https://lubeznygospodin.github.io/clavis-prototype/recept-bezalkogolnyj-koktejl-pandan): моктейль, основа CLAVIS «Пандан / Банан / Безалкогольный вермут»
+- [Безалкогольный спритц «Драгонфрут»](https://lubeznygospodin.github.io/clavis-prototype/recept-bezalkogolnyj-spritc-dragonfrut): моктейль, основа CLAVIS «Драгонфрут / Личи / Белый кардамон»
+- [Безалкогольный спритц «Кастелла кейк»](https://lubeznygospodin.github.io/clavis-prototype/recept-bezalkogolnyj-spritc-kastella-kejk): моктейль, основа CLAVIS «Кастелла кейк / Клубника / Бобы тонка»
+- [Безалкогольный спритц «Лаванда»](https://lubeznygospodin.github.io/clavis-prototype/recept-bezalkogolnyj-spritc-lavanda): моктейль, основа CLAVIS «Лаванда / Зизифора / Кактус»
+- [Безалкогольный спритц «Мандарин»](https://lubeznygospodin.github.io/clavis-prototype/recept-bezalkogolnyj-spritc-mandarin): моктейль, основа CLAVIS «Мандарин / Безалкогольный биттер»
+- [Безалкогольный спритц «Манго»](https://lubeznygospodin.github.io/clavis-prototype/recept-bezalkogolnyj-spritc-mango): моктейль, основа CLAVIS «Манго / Маракуйя / Кокос»
+- [Безалкогольный спритц «Роза»](https://lubeznygospodin.github.io/clavis-prototype/recept-bezalkogolnyj-spritc-roza): моктейль, основа CLAVIS «Роза / Ревень / Грейпфрут»
+- [Безалкогольный спритц «Саган дайля»](https://lubeznygospodin.github.io/clavis-prototype/recept-bezalkogolnyj-spritc-sagan-dajlya): моктейль, основа CLAVIS «Саган дайля / Ваниль / Зеленое яблоко»
+- [Безалкогольный спритц «Васильки»](https://lubeznygospodin.github.io/clavis-prototype/recept-bezalkogolnyj-spritc-vasilki): моктейль, основа CLAVIS «Васильки / Черемуха / Голубика»
+- [Хайбол «Арбуз» с текилой](https://lubeznygospodin.github.io/clavis-prototype/recept-hajbol-arbuz-s-tekiloj): коктейль, основа CLAVIS «Арбуз / Безалкогольный биттер»
+- [Хайбол «Груша» с грушевой водкой](https://lubeznygospodin.github.io/clavis-prototype/recept-hajbol-grusha-s-grushevoj-vodkoj): коктейль, основа CLAVIS «Груша / Жасмин / Виноград»
+- [Хайбол «Лаванда» с текилой](https://lubeznygospodin.github.io/clavis-prototype/recept-hajbol-lavanda-s-tekiloj): коктейль, основа CLAVIS «Лаванда / Зизифора / Кактус»
+- [Хайбол «Лимонный мирт» с ракией](https://lubeznygospodin.github.io/clavis-prototype/recept-hajbol-limonnyj-mirt-s-rakiej): коктейль, основа CLAVIS «Лимонный мирт / Иланг-иланг / Вербена»
+- [Хайбол «Лимонный тарт» с джином](https://lubeznygospodin.github.io/clavis-prototype/recept-hajbol-limonnyj-tart-s-dzhinom): коктейль, основа CLAVIS «Лимонный тарт / Сенча / Ваниль»
+- [Хайбол «Мандарин» с джином](https://lubeznygospodin.github.io/clavis-prototype/recept-hajbol-mandarin-s-dzhinom): коктейль, основа CLAVIS «Мандарин / Безалкогольный биттер»
+- [Хайбол «Морошка» с водкой](https://lubeznygospodin.github.io/clavis-prototype/recept-hajbol-moroshka-s-vodkoj): коктейль, основа CLAVIS «Морошка / Малина / Пихта»
+- [Хайбол «Пандан» с ромом](https://lubeznygospodin.github.io/clavis-prototype/recept-hajbol-pandan-s-romom): коктейль, основа CLAVIS «Пандан / Банан / Безалкогольный вермут»
+- [Хайбол «Персик» с виски](https://lubeznygospodin.github.io/clavis-prototype/recept-hajbol-persik-s-viski): коктейль, основа CLAVIS «Персик / Ханибуш / Лайм / Эстрагон»
+- [Хайбол «Роза» с джином](https://lubeznygospodin.github.io/clavis-prototype/recept-hajbol-roza-s-dzhinom): коктейль, основа CLAVIS «Роза / Ревень / Грейпфрут»
+- [Хайбол «Роза» с текилой](https://lubeznygospodin.github.io/clavis-prototype/recept-hajbol-roza-s-tekiloj): коктейль, основа CLAVIS «Роза / Ревень / Грейпфрут»
+- [Коктейль «Арбуз» с джином](https://lubeznygospodin.github.io/clavis-prototype/recept-koktejl-arbuz-s-dzhinom): коктейль, основа CLAVIS «Арбуз / Безалкогольный биттер»
+- [Коктейль «Чёрная смородина» с джином](https://lubeznygospodin.github.io/clavis-prototype/recept-koktejl-chernaya-smorodina-s-dzhinom): коктейль, основа CLAVIS «Чёрная смородина \ Ладан»
+- [Коктейль «Чёрная смородина» с ракией и вермутом](https://lubeznygospodin.github.io/clavis-prototype/recept-koktejl-chernaya-smorodina-s-rakiej-i-vermutom): коктейль, основа CLAVIS «Чёрная смородина \ Ладан»
+- [Коктейль «Драгонфрут» с джином](https://lubeznygospodin.github.io/clavis-prototype/recept-koktejl-dragonfrut-s-dzhinom): коктейль, основа CLAVIS «Драгонфрут / Личи / Белый кардамон»
+- [Коктейль «Фейхоа» с джином](https://lubeznygospodin.github.io/clavis-prototype/recept-koktejl-fejhoa-s-dzhinom): коктейль, основа CLAVIS «Фейхоа / Еловые иголки»
+- [Коктейль «Фейхоа» с текилой](https://lubeznygospodin.github.io/clavis-prototype/recept-koktejl-fejhoa-s-tekiloj): коктейль, основа CLAVIS «Фейхоа / Еловые иголки»
+- [Коктейль «Фейхоа» с виски](https://lubeznygospodin.github.io/clavis-prototype/recept-koktejl-fejhoa-s-viski): коктейль, основа CLAVIS «Фейхоа / Еловые иголки»
+- [Коктейль «Груша» с мескалем](https://lubeznygospodin.github.io/clavis-prototype/recept-koktejl-grusha-s-meskalem): коктейль, основа CLAVIS «Груша / Жасмин / Виноград»
+- [Коктейль «Кастелла кейк» с джином](https://lubeznygospodin.github.io/clavis-prototype/recept-koktejl-kastella-kejk-s-dzhinom): коктейль, основа CLAVIS «Кастелла кейк / Клубника / Бобы тонка»
+- [Коктейль «Кастелла кейк» с текилой](https://lubeznygospodin.github.io/clavis-prototype/recept-koktejl-kastella-kejk-s-tekiloj): коктейль, основа CLAVIS «Кастелла кейк / Клубника / Бобы тонка»
+- [Коктейль «Кастелла кейк» со светлым ромом](https://lubeznygospodin.github.io/clavis-prototype/recept-koktejl-kastella-kejk-so-svetlym-romom): коктейль, основа CLAVIS «Кастелла кейк / Клубника / Бобы тонка»
+- [Коктейль «Кинза» с ракией и портвейном](https://lubeznygospodin.github.io/clavis-prototype/recept-koktejl-kinza-s-rakiej-i-portvejnom): коктейль, основа CLAVIS «Кинза / Черешня / Конопля»
+- [Коктейль «Кинза» с текилой](https://lubeznygospodin.github.io/clavis-prototype/recept-koktejl-kinza-s-tekiloj): коктейль, основа CLAVIS «Кинза / Черешня / Конопля»
+- [Коктейль «Клюква» с джином](https://lubeznygospodin.github.io/clavis-prototype/recept-koktejl-klyukva-s-dzhinom): коктейль, основа CLAVIS «Клюква / Цитрус / Розмарин»
+- [Коктейль «Клюква» с водкой](https://lubeznygospodin.github.io/clavis-prototype/recept-koktejl-klyukva-s-vodkoj): коктейль, основа CLAVIS «Клюква / Цитрус / Розмарин»
+- [Коктейль «Лаванда» с водкой](https://lubeznygospodin.github.io/clavis-prototype/recept-koktejl-lavanda-s-vodkoj): коктейль, основа CLAVIS «Лаванда / Зизифора / Кактус»
+- [Коктейль «Лимонный мирт» с текилой](https://lubeznygospodin.github.io/clavis-prototype/recept-koktejl-limonnyj-mirt-s-tekiloj): коктейль, основа CLAVIS «Лимонный мирт / Иланг-иланг / Вербена»
+- [Коктейль «Лимонный тарт» с водкой](https://lubeznygospodin.github.io/clavis-prototype/recept-koktejl-limonnyj-tart-s-vodkoj): коктейль, основа CLAVIS «Лимонный тарт / Сенча / Ваниль»
+- [Коктейль «Мандарин» с текилой](https://lubeznygospodin.github.io/clavis-prototype/recept-koktejl-mandarin-s-tekiloj): коктейль, основа CLAVIS «Мандарин / Безалкогольный биттер»
+- [Коктейль «Манго» со светлым ромом](https://lubeznygospodin.github.io/clavis-prototype/recept-koktejl-mango-so-svetlym-romom): коктейль, основа CLAVIS «Манго / Маракуйя / Кокос»
+- [Коктейль «Морошка» с виски](https://lubeznygospodin.github.io/clavis-prototype/recept-koktejl-moroshka-s-viski): коктейль, основа CLAVIS «Морошка / Малина / Пихта»
+- [Коктейль «Пандан» с джином](https://lubeznygospodin.github.io/clavis-prototype/recept-koktejl-pandan-s-dzhinom): коктейль, основа CLAVIS «Пандан / Банан / Безалкогольный вермут»
+- [Коктейль «Роза» с джином](https://lubeznygospodin.github.io/clavis-prototype/recept-koktejl-roza-s-dzhinom): коктейль, основа CLAVIS «Роза / Ревень / Грейпфрут»
+- [Коктейль «Саган дайля» с джином](https://lubeznygospodin.github.io/clavis-prototype/recept-koktejl-sagan-dajlya-s-dzhinom): коктейль, основа CLAVIS «Саган дайля / Ваниль / Зеленое яблоко»
+- [Коктейль «Саган дайля» с водкой](https://lubeznygospodin.github.io/clavis-prototype/recept-koktejl-sagan-dajlya-s-vodkoj): коктейль, основа CLAVIS «Саган дайля / Ваниль / Зеленое яблоко»
+- [Коктейль «Шисо» с джином](https://lubeznygospodin.github.io/clavis-prototype/recept-koktejl-shiso-s-dzhinom): коктейль, основа CLAVIS «Шисо / Земляника / Лемонграсс»
+- [Коктейль «Шисо» с кальвадосом](https://lubeznygospodin.github.io/clavis-prototype/recept-koktejl-shiso-s-kalvadosom): коктейль, основа CLAVIS «Шисо / Земляника / Лемонграсс»
+- [Коктейль «Васильки» с джином и рислингом](https://lubeznygospodin.github.io/clavis-prototype/recept-koktejl-vasilki-s-dzhinom-i-rislingom): коктейль, основа CLAVIS «Васильки / Черёмуха / Голубика»
+- [Коктейль «Васильки» с ягодной водкой](https://lubeznygospodin.github.io/clavis-prototype/recept-koktejl-vasilki-s-yagodnoj-vodkoj): коктейль, основа CLAVIS «Васильки / Черемуха / Голубика»
+- [Коктейль «Юдзу» с джином](https://lubeznygospodin.github.io/clavis-prototype/recept-koktejl-yudzu-s-dzhinom): коктейль, основа CLAVIS «Юдзу / Бамбук / Лемонграсс»
+- [Коктейль «Юдзу» с саке](https://lubeznygospodin.github.io/clavis-prototype/recept-koktejl-yudzu-s-sake): коктейль, основа CLAVIS «Юдзу / Бамбук / Лемонграсс»
+- [Лимонад «Чёрная смородина, апельсин и масала»](https://lubeznygospodin.github.io/clavis-prototype/recept-limonad-chernaya-smorodina-apelsin-i-masala): лимонад, основа CLAVIS «Чёрная смородина / Апельсин / Масала»
+- [Лимонад «Чёрная смородина, манго и ваниль»](https://lubeznygospodin.github.io/clavis-prototype/recept-limonad-chernaya-smorodina-mango-i-vanil): лимонад, основа CLAVIS «Чёрная смородина / Манго / Ваниль»
+- [Лимонад «Киви, крыжовник и эстрагон»](https://lubeznygospodin.github.io/clavis-prototype/recept-limonad-kivi-kryzhovnik-i-estragon): лимонад, основа CLAVIS «Киви / Крыжовник / Эстрагон»
+- [Лимонад «Малина и маракуйя»](https://lubeznygospodin.github.io/clavis-prototype/recept-limonad-malina-i-marakujya): лимонад, основа CLAVIS «Малина / Маракуйя / Лемонграсс»
+- [Спритц «Арбуз» с игристым](https://lubeznygospodin.github.io/clavis-prototype/recept-spritc-arbuz-s-igristym): коктейль, основа CLAVIS «Арбуз / Безалкогольный биттер»
+- [Спритц «Драгонфрут» со светлым ромом](https://lubeznygospodin.github.io/clavis-prototype/recept-spritc-dragonfrut-so-svetlym-romom): коктейль, основа CLAVIS «Драгонфрут / Личи / Белый кардамон»
+- [Спритц «Груша» с водкой](https://lubeznygospodin.github.io/clavis-prototype/recept-spritc-grusha-s-vodkoj): коктейль, основа CLAVIS «Груша / Жасмин / Виноград»
+- [Спритц «Кинза» с бренди](https://lubeznygospodin.github.io/clavis-prototype/recept-spritc-kinza-s-brendi): коктейль, основа CLAVIS «Кинза / Черешня / Конопля»
+- [Спритц «Клюква» со светлым ромом](https://lubeznygospodin.github.io/clavis-prototype/recept-spritc-klyukva-so-svetlym-romom): коктейль, основа CLAVIS «Клюква / Цитрус / Розмарин»
+- [Спритц «Лаванда» с джином](https://lubeznygospodin.github.io/clavis-prototype/recept-spritc-lavanda-s-dzhinom): коктейль, основа CLAVIS «Лаванда / Зизифора / Кактус»
+- [Спритц «Лимонный мирт» с водкой](https://lubeznygospodin.github.io/clavis-prototype/recept-spritc-limonnyj-mirt-s-vodkoj): коктейль, основа CLAVIS «Лимонный мирт / Иланг-иланг / Вербена»
+- [Спритц «Лимонный тарт» с вермутом и игристым](https://lubeznygospodin.github.io/clavis-prototype/recept-spritc-limonnyj-tart-s-vermutom-i-igristym): коктейль, основа CLAVIS «Лимонный тарт / Сенча / Ваниль»
+- [Спритц «Мандарин» с водкой](https://lubeznygospodin.github.io/clavis-prototype/recept-spritc-mandarin-s-vodkoj): коктейль, основа CLAVIS «Мандарин / Безалкогольный биттер»
+- [Спритц «Манго» с водкой](https://lubeznygospodin.github.io/clavis-prototype/recept-spritc-mango-s-vodkoj): коктейль, основа CLAVIS «Манго / Маракуйя / Кокос»
+- [Спритц «Морошка» с джином](https://lubeznygospodin.github.io/clavis-prototype/recept-spritc-moroshka-s-dzhinom): коктейль, основа CLAVIS «Морошка / Малина / Пихта»
+- [Спритц «Персик» с ромом](https://lubeznygospodin.github.io/clavis-prototype/recept-spritc-persik-s-romom): коктейль, основа CLAVIS «Персик / Ханибуш / Лайм / Эстрагон»
+- [Спритц «Васильки» с джином](https://lubeznygospodin.github.io/clavis-prototype/recept-spritc-vasilki-s-dzhinom): коктейль, основа CLAVIS «Васильки / Черемуха / Голубика»
 
 ## Контакты
 Телефон +7 980 800-12-75, почта order.clavis@yandex.ru
