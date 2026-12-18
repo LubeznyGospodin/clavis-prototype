@@ -53,7 +53,7 @@ document.addEventListener('DOMContentLoaded', () => {
   document.addEventListener('click', (e) => { if (!e.target.closest('.hmenu') || e.target.closest('.hmenu__list a')) closeMenu(); });
   $$('[data-t]').forEach((a) => a.addEventListener('click', (e) => {
     e.preventDefault(); menu.classList.remove('is-open');
-    scrollTo({ top: $('#story').offsetTop + parseFloat(a.dataset.t) * H, behavior: 'smooth' });
+    scrollTo({ top: $('#story').offsetTop + parseFloat(a.dataset.t) * U, behavior: 'smooth' });
   }));
 
   /* ---------- Карусель вкусов ---------- */
@@ -132,7 +132,7 @@ document.addEventListener('DOMContentLoaded', () => {
   ];
   const B0 = 1.9, BS = 1.03;
   $('#bnav').innerHTML = BEN.map((b, i) => `<button type="button" data-b="${i}" aria-label="${esc(b.title)}">${ICON[b.icon]}</button>`).join('');
-  $('#bnav').addEventListener('click', (e) => { const b = e.target.closest('[data-b]'); if (b) scrollTo({ top: $('#story').offsetTop + (B0 + (+b.dataset.b + 0.5) * BS) * H, behavior: 'smooth' }); });
+  $('#bnav').addEventListener('click', (e) => { const b = e.target.closest('[data-b]'); if (b) scrollTo({ top: $('#story').offsetTop + (B0 + (+b.dataset.b + 0.5) * BS) * U, behavior: 'smooth' }); });
   const CH = 'АБВГДЕЖЗИКЛМНОПРСТУФХЧШЩЭЮЯ0123456789%';
   function scramble(el, text) {
     cancelAnimationFrame(el._r);
@@ -177,12 +177,14 @@ document.addEventListener('DOMContentLoaded', () => {
   const story = $('#story'), heroUi = $('#heroUi');
   // На телефоне адресная строка прячется и меняет innerHeight. Высоту берём только при смене ширины, иначе сцены дёргаются.
   let H = innerHeight, lastW = innerWidth;
-  const setH = () => document.documentElement.style.setProperty('--sh', `${H}px`);
+  // на телефоне сцена короче: один шаг истории занимает чуть больше полэкрана
+  let U = H;
+  const setH = () => { U = H * (mobile() ? 0.55 : 1); document.documentElement.style.setProperty('--sh', `${H}px`); document.documentElement.style.setProperty('--su', `${U}px`); };
   addEventListener('resize', () => { if (innerWidth !== lastW || !mobile()) { lastW = innerWidth; H = innerHeight; setH(); } });
   setH();
   function frame(now) {
     const W = innerWidth;
-    T = clamp((scrollY - story.offsetTop) / H, -1, 9);
+    T = clamp((scrollY - story.offsetTop) / U, -1, 9);
     const t = T;
     // карусель плавно доезжает до выбранного вкуса
     const target = pos + (((act - pos) % N) + N * 1.5) % N - N / 2;
@@ -199,7 +201,7 @@ document.addEventListener('DOMContentLoaded', () => {
       const r = TILT[i] * Math.min(ad, 1) + Math.sin(fl * 0.7 + i * 2) * 2;
       im.style.transform = `translate(-50%, -50%) translate(${x}px, ${y}vh) rotate(${r}deg) scale(${s})`;
       im.style.opacity = clamp(ad * 1.6) * clamp(5.2 - ad) * (1 - out);
-      im.style.filter = `brightness(${0.5 - Math.min(ad, 4) * 0.06}) drop-shadow(0 30px 40px rgba(0,0,0,.6))`;
+      im.style.filter = mobile() ? `brightness(${0.5 - Math.min(ad, 4) * 0.06})` : `brightness(${0.5 - Math.min(ad, 4) * 0.06}) drop-shadow(0 30px 40px rgba(0,0,0,.6))`;
       im.style.zIndex = 10 - Math.round(ad);
       im.style.pointerEvents = out > 0.1 ? 'none' : 'auto';
     });
@@ -234,6 +236,7 @@ document.addEventListener('DOMContentLoaded', () => {
     // смена сцены звучит переходом
     const sc = t < 0.5 ? 0 : t < 1.8 ? 1 : t < 6.2 ? 2 : t < 8 ? 3 : 4;
     if (sc !== scene) { scene = sc; sfx.play('whoosh', 600); }
+    document.documentElement.classList.toggle('is-scrolled', scrollY > 40);
     $('#progress').style.width = `${clamp(scrollY / (document.documentElement.scrollHeight - H)) * 100}%`;
     requestAnimationFrame(frame);
   }
@@ -245,7 +248,7 @@ document.addEventListener('DOMContentLoaded', () => {
   function drawWave() {
     const lines = LINES.filter((l) => withImg.some((p) => p.line === l.id));
     $('#lineChips').innerHTML = [['', 'Все'], ...lines.map((l) => [l.id, l.name])].map(([id, n]) => `<button type="button" data-wl="${id}" class="${id === wl ? 'is-on' : ''}">${n}</button>`).join('');
-    wave.innerHTML = withImg.filter((p) => !wl || p.line === wl).map((p) => `<a href="${pUrl(p.id)}" data-name="${esc(p.name)}"><img src="${smImg(p)}" alt="${esc(p.name)}" loading="lazy"></a>`).join('');
+    wave.innerHTML = withImg.filter((p) => !wl || p.line === wl).map((p) => `<a href="${pUrl(p.id)}" data-name="${esc(p.name)}" style="--c:${p.color}"><img src="${smImg(p)}" alt="${esc(p.name)}" loading="lazy"></a>`).join('');
     wave.scrollLeft = 0; requestAnimationFrame(shelf);
   }
   $('#lineChips').addEventListener('click', (e) => { const b = e.target.closest('[data-wl]'); if (b) { wl = b.dataset.wl; drawWave(); } });
@@ -325,6 +328,7 @@ document.addEventListener('DOMContentLoaded', () => {
     const leads = store.get('clavis_leads', []);
     leads.push({ subject: `[${who === 'pro' ? 'Заведение' : 'Дом'}] Мистический подарок с главной`, tried: tried === 'love' ? 'уже пробовал' : 'ещё не пробовал', ...Object.fromEntries(new FormData(e.target)), at: new Date().toISOString() });
     store.set('clavis_leads', leads); store.set('clavis_promo', 'CLAVIS5');
+    const last = leads[leads.length - 1]; send('lead', last.subject, last);
     step('win'); sfx.play('pop'); buzz(30);
     setTimeout(() => { closeCap(); location.href = who === 'pro' ? 'zavedeniyam.html#form' : 'katalog.html'; }, 2200);
   });

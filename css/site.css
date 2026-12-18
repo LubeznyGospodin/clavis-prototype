@@ -421,9 +421,10 @@ p { margin: 0 0 1em; }
 .catbar.is-stuck .chip { padding: 5px 12px; }
 @media (max-width: 1080px) { .catbar { top: 72px; } }
 
-/* Шапка на телефоне уезжает вместе со страницей. Открытое меню прижимает её к верху. */
+/* На телефоне шапка закреплена и закрыта плотным фоном, чтобы контент под неё уходил, а не налезал. */
 @media (max-width: 760px) {
-  .top { position: relative; }
+  .top { position: sticky; top: 0; box-shadow: 0 8px 18px -12px rgba(0, 0, 0, .6); }
+  .dark .top { background: rgba(7, 6, 10, .97); }
   html.menu-open .top { position: fixed; left: 0; right: 0; top: 0; }
   html.menu-open body { overflow: hidden; }
   .catbar, .catbar.is-stuck { position: static; box-shadow: none; padding: 0; margin: 0 0 24px; }
@@ -585,4 +586,23 @@ h2.h3 { font-size: 24px; margin-bottom: 10px; }
   .gal__stage { min-height: 0; }
   .gal__img { max-height: 58vh; }
   .pdp-hero { background: radial-gradient(ellipse 90% 45% at 50% 30%, var(--tint, #2a1a22) 0%, transparent 70%); }
+}
+
+/* Карточки вкусов: бутылка крупнее и подсвечена сзади цветом вкуса, чтобы читалась на тёмном фоне */
+.dark .product .arch { background: radial-gradient(ellipse 60% 46% at 50% 58%, color-mix(in srgb, var(--c, #888) 70%, #fff) 0%, color-mix(in srgb, var(--c, #888) 55%, transparent) 34%, transparent 72%), radial-gradient(ellipse 90% 60% at 50% 100%, color-mix(in srgb, var(--c, #555) 45%, #0b0a0e) 0%, #0b0a0e 75%); }
+.dark .product .arch img.bottle { height: 90%; bottom: 3%; filter: drop-shadow(0 16px 16px rgba(0, 0, 0, .55)) brightness(1.06) contrast(1.04); }
+@media (max-width: 760px) {
+  .product .arch-frame { margin: 0 0 12px; }
+  .dark .product .arch img.bottle { height: 92%; }
+  .product__name { font-size: 15px; line-height: 1.25; }
+}
+/* Карточки рецептов и статей на телефоне: фото слева небольшим квадратом, текст справа */
+@media (max-width: 640px) {
+  .entry { display: grid; grid-template-columns: 112px 1fr; align-items: center; }
+  .entry__img { width: 112px; aspect-ratio: auto; align-self: stretch; min-height: 112px; }
+  .entry__img img { position: static; width: 112px; height: 100%; min-height: 112px; }
+  .entry__body { padding: 14px 16px; }
+  .entry__body h3 { font-size: 17px; margin: 4px 0; }
+  .entry__body p { font-size: 13px; margin: 0; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+  .entry__body .link { display: none; }
 }

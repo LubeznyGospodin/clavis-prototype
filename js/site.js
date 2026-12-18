@@ -200,7 +200,7 @@ function footer() {
       <div><img class="logo" src="img/logo-white.png" alt="CLAVIS"><p>Основы для коктейлей, лимонадов и чая. Все позиции 0% ABV. Варим с 2020 года.</p>
         <a href="tel:${CONTACTS.phoneHref}">${CONTACTS.phone}</a><a href="mailto:${CONTACTS.email}">${CONTACTS.email}</a></div>
       <div><h4>Для бизнеса</h4><a href="zavedeniyam.html">Заведениям</a><a href="distributoram.html">Дистрибьюторам</a><a href="kontraktnoe-proizvodstvo.html">Контрактное производство</a></div>
-      <div><h4>Вкусы</h4><a href="katalog.html">Каталог</a><a href="kordialy.html">Кордиалы</a><a href="koncentraty.html">Концентраты</a><a href="kokteylnaya-seriya.html">Коктейльная серия</a><a href="fruitopia.html">Сиропы FRUITOPIA</a><a href="novinki.html">Новинки</a><a href="recepty.html">Рецепты</a><a href="kordial-koncentrat-sirop.html">Кордиал, концентрат и сироп</a><a href="dlya-doma.html">Для дома</a><a href="zhurnal.html">Журнал</a></div>
+      <div><h4>Вкусы</h4><a href="katalog.html">Каталог</a><a href="recepty.html">Рецепты</a><a href="dlya-doma.html">Для дома</a><a href="zhurnal.html">Журнал</a></div>
       <div><h4>Компания</h4><a href="o-kompanii.html">О компании</a><a href="kontakty.html">Контакты</a><a href="dostavka.html">Доставка и возврат</a><a href="oferta.html">Оферта</a><a href="politika.html">Политика персональных данных</a><a href="soglasie.html">Согласие на обработку</a></div>
     </div>
     <div class="foot__legal"><span>© CLAVIS, 2020–2026. Продукция не содержит алкоголя.</span><span>Строки о смешивании с крепким алкоголем адресованы профессионалам 18+.</span></div>
@@ -216,6 +216,11 @@ function consentField(id) {
   <label class="check"><input type="checkbox" name="news"> <span>Хочу получать новости и рецепты CLAVIS</span></label>`;
 }
 
+// Заявка уходит письмом через send.php на хостинге; keepalive доносит её, даже когда страница уже переходит на «Спасибо»
+function send(kind, subject, data) {
+  try { return fetch('send.php', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ kind, subject, data }), keepalive: true }).catch(() => {}); } catch { return Promise.resolve(); }
+}
+
 function bindForms() {
   $$('form[data-lead]').forEach((f) => f.addEventListener('submit', (e) => {
     e.preventDefault();
@@ -226,6 +231,7 @@ function bindForms() {
     const subject = `[${DIRECTIONS[dir] || dir}] ${title}${d.city || d.region ? ' · ' + (d.city || d.region) : ''}`;
     if (f.dataset.withSet !== undefined) d.set = tasting.all().map((id) => byId(PRODUCTS, id)?.name).join('; ');
     const leads = store.get('clavis_leads', []); leads.push({ subject, ...d, at: new Date().toISOString() }); store.set('clavis_leads', leads);
+    send('lead', subject, d);
     try { sessionStorage.setItem('clavis_last', JSON.stringify({ kind: 'lead', subject })); } catch {}
     location.href = 'spasibo.html';
   }));

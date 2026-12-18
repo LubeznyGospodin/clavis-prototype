@@ -11,6 +11,9 @@
 /* Шапка */
 .hbar { position: fixed; top: 0; left: 0; right: 0; z-index: 60; height: 104px; display: grid; grid-template-columns: 1fr auto 1fr; align-items: center; padding: 18px 58px 0; pointer-events: none; }
 .hbar > * { pointer-events: auto; }
+/* плотная плашка: страница уходит под шапку и не налезает на логотип */
+.hbar::before { content: ''; position: absolute; inset: 0; z-index: -1; background: linear-gradient(180deg, rgba(7, 6, 10, .96), rgba(7, 6, 10, .88)); backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px); border-bottom: 1px solid rgba(255, 255, 255, .08); opacity: 0; transition: opacity .3s; }
+html.is-scrolled .hbar::before { opacity: 1; }
 .hbar__progress { position: absolute; top: 20px; left: 58px; right: 58px; height: 1px; background: rgba(255, 255, 255, .14); }
 .hbar__progress i { position: absolute; left: 0; top: 0; height: 1px; width: 0; background: linear-gradient(90deg, rgba(255, 255, 255, .5), #fff); box-shadow: 0 0 10px 1px #fff; }
 .hbar__logo img { width: 128px; display: block; }
@@ -62,7 +65,7 @@
 .frame i:nth-child(3) { bottom: 0; left: 0; border-width: 0 0 1px 1px; } .frame i:nth-child(4) { bottom: 0; right: 0; border-width: 0 1px 1px 0; }
 
 /* История на скролле */
-.story { height: 900vh; height: calc(var(--sh, 100vh) * 9); position: relative; }
+.story { height: 900vh; height: calc(var(--su, var(--sh, 100vh)) * 9 + var(--sh, 100vh) - var(--su, var(--sh, 100vh))); position: relative; }
 .stage { position: sticky; top: 0; height: 100vh; height: var(--sh, 100svh); overflow: hidden; touch-action: pan-y; }
 .big { touch-action: manipulation; }
 .stage__bg { position: absolute; inset: 0; background: #000; transition: background .8s; }
@@ -123,8 +126,12 @@
 .wave::-webkit-scrollbar { display: none; }
 .wave.is-drag { cursor: grabbing; scroll-snap-type: none; }
 /* --k от 0 до 1: насколько бутылка близко к центру */
-.wave a { --k: 0; flex: 0 0 auto; display: block; scroll-snap-align: center; transform-origin: 50% 100%; transform: scale(calc(.88 + var(--k) * .12)); filter: brightness(calc(.72 + var(--k) * .38)); transition: transform .25s ease-out, filter .25s; -webkit-box-reflect: below 2px linear-gradient(transparent 72%, rgba(255, 255, 255, .16)); }
+.wave a { --k: 0; flex: 0 0 auto; display: block; scroll-snap-align: center; transform-origin: 50% 100%; transform: scale(calc(.88 + var(--k) * .12)); filter: brightness(calc(.86 + var(--k) * .26)); transition: transform .25s ease-out, filter .25s; -webkit-box-reflect: below 2px linear-gradient(transparent 72%, rgba(255, 255, 255, .16)); }
 .wave a:hover, .wave a:focus-visible { filter: brightness(1.1); }
+/* подсветка за бутылкой в цвет вкуса: прячет разницу в уровне налива и вытаскивает бутылку из темноты */
+.wave a { position: relative; isolation: isolate; }
+.wave a::before { content: ''; position: absolute; z-index: -1; left: 50%; bottom: 8%; width: 190%; aspect-ratio: 1; translate: -50% 0; border-radius: 50%; background: radial-gradient(closest-side, color-mix(in srgb, var(--c, #c84) 75%, #fff) 0%, color-mix(in srgb, var(--c, #c84) 45%, transparent) 38%, transparent 72%); opacity: calc(.35 + var(--k) * .55); pointer-events: none; }
+.wave a::after { content: ''; position: absolute; z-index: -1; left: 8%; right: 8%; bottom: -6px; height: 14px; border-radius: 50%; background: radial-gradient(closest-side, rgba(255,255,255,.35), transparent); }
 .wave img { height: 44vh; min-height: 280px; width: auto; display: block; pointer-events: none; filter: drop-shadow(0 18px 18px rgba(0, 0, 0, .6)); }
 .lineup__foot { display: flex; justify-content: space-between; align-items: center; gap: 20px; }
 .lineup__foot span { font: italic 900 clamp(22px, 2.4vw, 34px)/1 var(--disp); text-transform: uppercase; }
@@ -159,7 +166,8 @@
 
 @media (max-width: 980px) { .doors { grid-template-columns: repeat(2, 1fr); } .faqs { margin: 0; } }
 @media (max-width: 760px) {
-  .hbar { padding: 14px 18px 0; height: 80px; }
+  .hbar { padding: 12px 18px 0; height: 72px; }
+  .hbar::before { opacity: 1; }
   .hbar__progress { left: 18px; right: 18px; top: 12px; }
   .hbar__logo img { width: 96px; }
   .hbar__cart, .hbar__cta { display: none; }
@@ -190,6 +198,8 @@
   .lineup__chips button { flex: 0 0 auto; }
   .wave { height: 52vh; min-height: 360px; padding: 0 20px 7vh; gap: 14px; scroll-snap-type: x mandatory; }
   .wave img { height: 36vh; min-height: 240px; }
+  .wave a { -webkit-box-reflect: none; transition: none; }
+  .wave img { filter: none; }
   .hmenu__list .m-only { display: block; }
   /* Шапка главной на телефоне: логотип и бургер, всё остальное в меню на весь экран */
   .hbar { grid-template-columns: 1fr auto; }
